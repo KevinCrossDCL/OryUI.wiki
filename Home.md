@@ -3,7 +3,7 @@
 Here you will find details for each of the UI components that's currently available with OryUI, including a list of the parameters that are available for each one and some example usage code.
 
 ## OryUIButton
-### Available parameters
+### Available parameters (all optional)
 * **color** : The colour of the button. Requires RGB values, or RGBA. Comma delimited.
 * **colorID** : The colour of the button. Requires a MakeColor() value/id.
 * **depth** : The depth of the button.
