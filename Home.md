@@ -37,3 +37,18 @@ Here you will find details for each of the UI components that's currently availa
 * **titleTextColorID** : The colour of the title text. Requires a MakeColor() value/id.
 * **titleTextSize** : The size of the title text. Accepts decimals.
 
+## OryUIList
+### Available parameters (all optional)
+Details to be added very soon
+
+## OryUIListItem
+### Available parameters (all optional)
+Details to be added very soon
+
+## OryUISprite
+### Available parameters (all optional)
+Details to be added very soon
+
+## OryUIText
+### Available parameters (all optional)
+Details to be added very soon
