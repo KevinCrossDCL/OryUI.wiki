@@ -18,7 +18,7 @@ Returns whether or not the button was released.
 ### OryUIGetButtonWidth(buttonID)
 Returns the width of the button.
 
-### OryUICreateButton(buttonID, parameters$)
+### OryUIUpdateButton(buttonID, parameters$)
 Updates a button. See Available Parameters section below for the options.
 
 ## Available Parameters (all optional)
