@@ -6,7 +6,7 @@ Creates a button and returns a button ID. See Available Parameters section below
 ### OryUIDeleteButton(buttonID)
 Deletes a button.
 
-### OryUIDeleteButton(buttonID)
+### OryUIGetButtonHeight(buttonID)
 Returns the height of the button.
 
 ### OryUIGetButtonPressed(buttonID)
