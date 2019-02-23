@@ -1,4 +1,3 @@
-## OryUIButton
 ### Available parameters (all optional)
 
 | Parameter | Description |
