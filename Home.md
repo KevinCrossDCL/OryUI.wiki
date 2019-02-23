@@ -6,6 +6,7 @@ Here you will find details for each of the UI components that's currently availa
 * [OryUIButtonGroup](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIButtonGroup)
 * [OryUIFloatingActionButton](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIFloatingActionButton)
 * [OryUIList](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIList)
+* [OryUIListItem](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIListItem)
 
 ## OryUICard
 ### Available parameters (all optional)
@@ -27,28 +28,6 @@ Here you will find details for each of the UI components that's currently availa
 * **titleTextColor** : The colour of the title text. Requires RGB values, or RGBA. Comma delimited.
 * **titleTextColorID** : The colour of the title text. Requires a MakeColor() value/id.
 * **titleTextSize** : The size of the title text. Accepts decimals.
-
-## OryUIListItem
-### Available parameters (all optional)
-* **color** : The background colour of the list item. Requires RGB values, or RGBA. Comma delimited.
-* **colorID** : The colour of the list item. Requires a MakeColor() value/id.
-* **leftLine1Text** : The text shown in line 1 on the left.
-* **leftLine1TextColor** : The colour of the text in line 1 on the left. Requires RGB values, or RGBA. Comma delimited.
-* **leftLine1TextColorID** : The colour of the text in line 1 on the left. Requires a MakeColor() value/id.
-* **leftLine1TextSize** : The size of the text in line 1 on the left. Accepts decimals.
-* **leftLine2Text** : The text shown in line 2 on the left.
-* **leftLine2TextColor** : The colour of the text in line 2 on the left. Requires RGB values, or RGBA. Comma delimited.
-* **leftLine2TextColorID** : The colour of the text in line 2 on the left. Requires a MakeColor() value/id.
-* **leftLine2TextSize** : The size of the text in line 2 on the left. Accepts decimals.
-* **leftThumbnailImageID** : Apply an image to the left of the list item. Requires a LoadImage() value/id.
-* **rightLine1Text** : The text shown in line 1 on the right.
-* **rightLine1TextColor** : The colour of the text in line 1 on the right. Requires RGB values, or RGBA. Comma delimited.
-* **rightLine1TextColorID** : The colour of the text in line 1 on the right. Requires a MakeColor() value/id.
-* **rightLine1TextSize** : The size of the text in line 1 on the right. Accepts decimals.
-* **rightLine2Text** : The text shown in line 2 on the right.
-* **rightLine2TextColor** : The colour of the text in line 2 on the right. Requires RGB values, or RGBA. Comma delimited.
-* **rightLine2TextColorID** : The colour of the text in line 2 on the right. Requires a MakeColor() value/id.
-* **rightLine2TextSize** : The size of the text in line 2 on the right. Accepts decimals.
 
 ## OryUISprite
 ### Available parameters (all optional)
