@@ -5,6 +5,7 @@ Here you will find details for each of the UI components that's currently availa
 * [OryUIButton](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIButton)
 * [OryUIButtonGroup](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIButtonGroup)
 * [OryUIFloatingActionButton](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIFloatingActionButton)
+* [OryUIList](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIList)
 
 ## OryUICard
 ### Available parameters (all optional)
@@ -26,16 +27,6 @@ Here you will find details for each of the UI components that's currently availa
 * **titleTextColor** : The colour of the title text. Requires RGB values, or RGBA. Comma delimited.
 * **titleTextColorID** : The colour of the title text. Requires a MakeColor() value/id.
 * **titleTextSize** : The size of the title text. Accepts decimals.
-
-## OryUIList
-### Available parameters (all optional)
-* **depth** : The depth of the list.
-* **itemSize** : The width and height of each list item, comma delimited. Accepts decimals.
-* **noOfLeftLines** : The number of lines on the left side of each list item. Accepts 0, 1, or 2.
-* **noOfRightLines** : The number of lines on the right side of each list item. Accepts 0, 1, or 2.
-* **position** : The x and y position where the list should be placed, comma delimited.
-* **showLeftThumbnail** : Shows a thumbnail/avatar image on the left if true. Accepts 0, 1, true, or false.		
-* **size** : The width and height of the list, comma delimited. Accepts decimals. **Height is currently ignored**
 
 ## OryUIListItem
 ### Available parameters (all optional)
