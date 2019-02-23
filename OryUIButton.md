@@ -21,7 +21,7 @@ Returns the width of the button.
 ### OryUICreateButton(buttonID, parameters$)
 Updates a button. See Available Parameters section below for the options.
 
-## Available parameters (all optional)
+## Available Parameters (all optional)
 
 | Parameter | Description |
 | :--- |:---|
