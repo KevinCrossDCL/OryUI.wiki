@@ -46,19 +46,28 @@ Updates a button. See Available Parameters section below for the options.
 ## Example Code
 
 To create a default button with no styling
-
 ```
 btnNext = OryUICreateButton("")
 ```
 
 To update an existing button
-
 ```
 OryUIUpdateButton(btnNext, "size:30,8;text:Next;textColor:255,255,255,255;textSize:5;color:41,128,185;offset:center;position:50,50")
 ```
 
 You can also create a button with the required settings with the OryUICreateButton function
-
 ```
 btnNext = OryUICreateButton("size:30,8;text:Next;textColor:255,255,255,255;textSize:5;color:41,128,185;offset:center;position:50,50")
+```
+
+To check if button released
+```
+btnNext = OryUICreateButton("size:30,8;text:Next;textColor:255,255,255,255;textSize:5;color:41,128,185;offset:center;position:50,50")
+
+do
+	if (OryUIGetButtonReleased(btnNext))
+		Message("Button Released")
+	endif
+    Sync()
+loop
 ```
