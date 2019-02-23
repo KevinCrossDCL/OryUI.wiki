@@ -9,24 +9,4 @@ Here you will find details for each of the UI components that's currently availa
 * [OryUIListItem](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIListItem)
 * [OryUISprite](https://github.com/KevinCrossDCL/OryUI/wiki/OryUISprite)
 * [OryUIText](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIText)
-
-## OryUICard
-### Available parameters (all optional)
-* **autoHeight** : If true the card will resize to fit the content text. Accepts the values true, false, 0, and 1.
-* **color** : The background colour of the card. Requires RGB values, or RGBA. Comma delimited.
-* **colorID** : The colour of the card. Requires a MakeColor() value/id.
-* **contentText** : The text shown in the body of the card. The main content.
-* **contentTextAlignment** : The alignment of the content text. Accepts left, center, and right. Also accepts the numeric values 0, 1, and 2.
-* **contentTextColor** : The colour of the content text. Requires RGB values, or RGBA. Comma delimited.
-* **contentTextColorID** : The colour of the content text. Requires a MakeColor() value/id.
-* **contentTextSize** : The size of the content text. Accepts decimals.
-* **depth** : The depth of the card.
-* **imageID** : Apply an image to the whole card background. Requires a LoadImage() value/id.
-* **offset** : The x and y position where the offset should be placed, comma delimited. Also accepts a single value 'center'. Accepts decimals.
-* **position** : The x and y position where the card should be placed, comma delimited.
-* **size** : The width and height of the card, comma delimited. Also accepts -1 in either one to create a square card. Accepts decimals.
-* **titleText** : The text shown in the title of the card.
-* **titleTextAlignment** : The alignment of the title text. Accepts left, center, and right. Also accepts the numeric values 0, 1, and 2.
-* **titleTextColor** : The colour of the title text. Requires RGB values, or RGBA. Comma delimited.
-* **titleTextColorID** : The colour of the title text. Requires a MakeColor() value/id.
-* **titleTextSize** : The size of the title text. Accepts decimals.
+* [OryUITextCard](https://github.com/KevinCrossDCL/OryUI/wiki/OryUITextCard)
