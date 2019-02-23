@@ -7,6 +7,7 @@ Here you will find details for each of the UI components that's currently availa
 * [OryUIFloatingActionButton](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIFloatingActionButton)
 * [OryUIList](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIList)
 * [OryUIListItem](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIListItem)
+* [OryUISprite](https://github.com/KevinCrossDCL/OryUI/wiki/OryUISprite)
 
 ## OryUICard
 ### Available parameters (all optional)
@@ -28,10 +29,6 @@ Here you will find details for each of the UI components that's currently availa
 * **titleTextColor** : The colour of the title text. Requires RGB values, or RGBA. Comma delimited.
 * **titleTextColorID** : The colour of the title text. Requires a MakeColor() value/id.
 * **titleTextSize** : The size of the title text. Accepts decimals.
-
-## OryUISprite
-### Available parameters (all optional)
-Details to be added very soon
 
 ## OryUIText
 ### Available parameters (all optional)
