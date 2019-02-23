@@ -1,4 +1,39 @@
-### Available parameters (all optional)
+## Available Functions
+
+### OryUICreateButtonGroup(parameters$)
+Creates a button group and returns a button group ID. See Available Parameters section below for the options.
+
+### OryUIDeleteButtonGroup(buttonGroupID)
+Deletes a button group.
+
+### OryUIGetButtonGroupHeight(buttonGroupID)
+Returns the height of the button group.
+
+### OryUIGetButtonGroupItemCount(buttonGroupID)
+Returns the number of buttons in the group.
+
+### OryUIGetButtonGroupItemPressed(buttonGroupID, itemID)
+Returns whether or not a specific button in the button group is being pressed.
+
+### OryUIGetButtonGroupItemReleased(buttonGroupID, itemID)
+Returns whether or not a specific button in the button group was released.
+
+### OryUIGetButtonGroupItemSelected(buttonGroupID)
+Returns the button number (itemID) that is selected.
+
+### OryUIInsertButtonGroupItem(buttonGroupID, index, parameters$)
+Inserts a button into the button group at the chosen location. At the moment -1 is the only accepted index, which will put a new button at the end of the list.
+
+### OryUIInsertButtonGroupListener(buttonGroupID)
+Required to update the selected and unselected styling to each button in the group.
+
+### OryUISetButtonGroupItemSelected(buttonGroupID, itemID)
+Sets which button is selected in the button group i.e. setting one as selected by default.
+
+### OryUIUpdateButtonGroup(buttonGroupID, parameters$)
+Updates a button group. See Available Parameters section below for the options.
+
+## Available Parameters (all optional)
 
 | Parameter | Description |
 | :--- |:---|
