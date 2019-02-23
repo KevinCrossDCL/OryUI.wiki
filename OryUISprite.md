@@ -1,4 +1,39 @@
-### Available parameters (all optional)
+## Available Functions
+
+### OryUICreateSprite(parameters$)
+Creates a sprite and returns a sprite ID. See Available Parameters section below for the options.
+
+### OryUIPinSpriteToBottomCentreOfSprite(spriteA, spriteB, offsetX#, offsetY#)
+Pins sprite A to the bottom center of sprite B.
+
+### OryUIPinSpriteToBottomLeftOfSprite(spriteA, spriteB, offsetX#, offsetY#)
+Pins sprite A to the bottom left of sprite B.
+
+### OryUIPinSpriteToBottomRightOfSprite(spriteA, spriteB, offsetX#, offsetY#)
+Pins sprite A to the bottom right of sprite B.
+
+### OryUIPinSpriteToCentreLeftOfSprite(spriteA, spriteB, offsetX#, offsetY#)
+Pins sprite A to centre left of sprite B.
+
+### OryUIPinSpriteToCentreOfSprite(spriteA, spriteB, offsetX#, offsetY#)
+Pins sprite A to centre of sprite B.
+
+### OryUIPinSpriteToCentreRightOfSprite(spriteA, spriteB, offsetX#, offsetY#)
+Pins sprite A to centre right of sprite B.
+
+### OryUIPinSpriteToSprite(spriteA, spriteB, offsetX#, offsetY#)
+Pins sprite A to sprite B.
+
+### OryUIPinSpriteToTopCentreOfSprite(spriteA, spriteB, offsetX#, offsetY#)
+Pins sprite A to top centre of sprite B.
+
+### OryUIPinSpriteToTopLeftOfSprite(spriteA, spriteB, offsetX#, offsetY#)
+Pins sprite A to top left of sprite B.
+
+### OryUIPinSpriteToTopRightOfSprite(spriteA, spriteB, offsetX#, offsetY#)
+Pins sprite A to top right of sprite B.
+
+## Available Parameters (all optional)
 
 | Parameter | Description |
 | :--- |:---|
