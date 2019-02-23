@@ -12,9 +12,6 @@ Returns the height of the list.
 ### OryUIGetListItemCount(listID)
 Returns the number of items in the list.
 
-### OryUIInsertListItem(listID, index, parameters$)
-Inserts a new item into the list at the chosen location. At the moment -1 is the only accepted index, which will put a new item at the end of the list.
-
 ### OryUISetListItemCount(listID, count)
 Sets the number of items in the list. Will remove or add items to the required amount.
 
