@@ -10,3 +10,4 @@ Here you will find details for each of the UI components that's currently availa
 * [OryUISprite](https://github.com/KevinCrossDCL/OryUI/wiki/OryUISprite)
 * [OryUIText](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIText)
 * [OryUITextCard](https://github.com/KevinCrossDCL/OryUI/wiki/OryUITextCard)
+* [OryUITextField](https://github.com/KevinCrossDCL/OryUI/wiki/OryUITextField)
