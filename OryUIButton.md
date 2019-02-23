@@ -1,4 +1,27 @@
-### Available parameters (all optional)
+## Available Functions
+
+### OryUICreateButton(oryUIComponentParameters$ as string)
+Creates a button and returns a button ID. See Available Parameters section below for the options.
+
+### OryUIDeleteButton(oryUIButtonID as integer)
+Deletes a button.
+
+### OryUIDeleteButton(oryUIButtonID as integer)
+Returns the height of the button.
+
+### OryUIGetButtonPressed(oryUIButtonID as integer)
+Returns whether or not the button is being pressed.
+
+### OryUIGetButtonReleased(oryUIButtonID as integer)
+Returns whether or not the button was released.
+
+### OryUIGetButtonWidth(oryUIButtonID as integer)
+Returns the width of the button.
+
+### OryUICreateButton(oryUIButtonID as integer, oryUIComponentParameters$ as string)
+Updates a button. See Available Parameters section below for the options.
+
+## Available parameters (all optional)
 
 | Parameter | Description |
 | :--- |:---|
