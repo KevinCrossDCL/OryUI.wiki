@@ -1,4 +1,27 @@
-### Available parameters (all optional)
+## Available Functions
+
+### OryUICreateFloatingActionButton(parameters$)
+Creates a floating action button and returns a floating action button ID. See Available Parameters section below for the options.
+
+### OryUIDeleteFloatingActionButton(floatingActionButtonID)
+Deletes a floating action button.
+
+### OryUIGetFloatingActionButtonPressed(floatingActionButtonID)
+Returns whether or not the floating action button is being pressed.
+
+### OryUIGetFloatingActionButtonReleased(floatingActionButtonID)
+Returns whether or not the floating action button was released.
+
+### OryUIHideFloatingActionButton(floatingActionButtonID)
+Hides the floating action button off screen.
+
+### OryUIShowFloatingActionButton(floatingActionButtonID)
+Shows the floating action button on screen.
+
+### OryUIUpdateFloatingActionButton(floatingActionButtonID, parameters$)
+Updates a button. See Available Parameters section below for the options.
+
+## Available Parameters (all optional)
 
 | Parameter | Description |
 | :--- |:---|
