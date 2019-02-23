@@ -21,7 +21,7 @@
 | supportingTextAlignment | The alignment of the supporting text. Accepts left, center, and right. Also accepts the numeric values 0, 1, and 2. |
 | supportingTextColor | The colour of the supporting text. Requires RGB values, or RGBA. Comma delimited. |
 | supportingTextColorID | The colour of the supporting text. Requires a MakeColor() value/id. |
-| supportingTextSize : The size of the supporting text. Accepts decimals. |
+| supportingTextSize | The size of the supporting text. Accepts decimals. |
 | width | The width of the card. Accepts decimals. |
 | x | The x position where the card should be placed. |
 | y | The y position where the card should be placed. |
