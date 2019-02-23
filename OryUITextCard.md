@@ -13,7 +13,7 @@
 | headerTextColorID | The colour of the header text. Requires a MakeColor() value/id. |
 | headerTextSize | The size of the header text. Accepts decimals. |
 | height | The height of the card. Accepts decimals. |
-imageID : Apply an image to the whole card background. Requires a LoadImage() value/id.
+| imageID | Apply an image to the whole card background. Requires a LoadImage() value/id. |
 | offset | The x and y position where the offset should be placed, comma delimited. Also accepts a single value 'center'. Accepts decimals. |
 | position | The x and y position where the card should be placed, comma delimited. |
 | size | The width and height of the card, comma delimited. Also accepts -1 in either one to create a square card. Accepts decimals. |
