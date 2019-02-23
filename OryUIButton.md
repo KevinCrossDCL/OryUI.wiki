@@ -6,6 +6,7 @@
 | colorID | The colour of the button. Requires a MakeColor() value/id. |
 | depth | The depth of the button. |
 | fixToScreen | Fixes the button to screen. |
+| height | The height of the button. Accepts decimals. |
 | imageID | Apply an image to the whole button background. Requires a LoadImage() value/id. |
 | offset | The x and y position where the offset should be placed, comma delimited. Also accepts a single value 'center'. Accepts decimals. |
 | position | The x and y position where the button should be placed, comma delimited. |
@@ -15,3 +16,6 @@
 | textBold | If the text is bold. Accepts the values true, false, 0, and 1. |
 | textColor | The colour of the button text. Requires RGB values, or RGBA. Comma delimited. |
 | textSize | The size of the button text. Accepts decimals. |
+| width | The width of the button. Accepts decimals. |
+| x | The x position where the button should be placed. |
+| y | The y position where the button should be placed. |
