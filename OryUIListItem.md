@@ -1,4 +1,12 @@
-### Available parameters (all optional)
+## Available Functions
+
+### OryUIInsertListItem(listID, index, parameters$)
+Inserts a new item into the list at the chosen location. At the moment -1 is the only accepted index, which will put a new item at the end of the list.
+
+### OryUIUpdateListItem(listID, listItemID, parameters$)
+Updates a specific list item in a list. See Available Parameters section below for the options.
+
+## Available Parameters (all optional)
 
 | Parameter | Description |
 | :--- |:---|
