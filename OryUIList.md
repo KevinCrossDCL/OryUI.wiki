@@ -1,3 +1,8 @@
+```diff
+- Please note that OryUIList will only create an empty list. It has to also be used with OryUIListItem 
+- to populate that list with items.
+```
+
 ## Available Functions
 
 ### OryUICreateList(parameters$)
@@ -32,3 +37,36 @@ Updates a list. See Available Parameters section below for the options.
 | width | The width of the list. |
 | x | The x position where the list should be placed. |
 | y | The y position where the list should be placed. |
+
+## Example Code
+
+To create an empty list
+```
+listLog = OryUICreateList("")
+```
+
+To update an existing list
+```
+OryUIUpdateList(listLog, "OryUIUpdateList(listLockLog, "noOfLeftLines:2;showLeftThumbnail:true;noOfRightLines:1;itemSize:100,8")
+```
+
+You can also create an empty list with the required settings with the OryUICreateList function
+```
+listLog = OryUICreateList("noOfLeftLines:2;showLeftThumbnail:true;noOfRightLines:1;itemSize:100,8")
+```
+
+You can set the number of items in the list before hand or insert them one at a time. See [OryUIListItem](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIListItem) for inserting items
+```
+OryUISetListItemCount(listLog, 12)
+```
+
+Example
+```
+listLog = OryUICreateList("noOfLeftLines:2;showLeftThumbnail:true;noOfRightLines:1;itemSize:100,8")
+OryUISetListItemCount(listLog, 5)
+
+do
+
+    Sync()
+loop
+```
