@@ -34,6 +34,13 @@ Updates a button. See Available Parameters section below for the options.
 | placement | Where to place on the screen or the sprite attached to. Accepts the values bottomLeft, bottomCenter, and bottomRight. More to come. |
 | shadow | If a shadow should be shown below the button. Accepts the values true, false, 0, and 1. |
 
+## Available Icons
+| Icon | Image |
+| :--- |:---|
+| add | |
+| camera | |
+| save | |
+
 ## Example Code
 
 To create a floating action button
