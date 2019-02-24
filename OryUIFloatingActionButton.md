@@ -53,7 +53,7 @@ OryUIHideFloatingActionButton(fabAdd)
 
 To check if floating action button was released
 ```
-if (OryUIGetFloatingActionButtonReleased(fabAdd) = 1)
+if (OryUIGetFloatingActionButtonReleased(fabAdd))
     print("Floating Action Button Released")
 endif
 ```
