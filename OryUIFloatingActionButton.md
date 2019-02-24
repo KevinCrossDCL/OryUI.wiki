@@ -37,7 +37,7 @@ Updates a button. See Available Parameters section below for the options.
 ## Available Icons
 | Icon | Image |
 | :--- |:---|
-| Add | [logo]: https://github.com/KevinCrossDCL/OryUI/blob/master/OryUIMedia/Icon-Add.png |
+| Add | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Add.png) |
 | Camera | |
 | Save | |
 
