@@ -51,3 +51,24 @@ Pins sprite A to top right of sprite B.
 | width | The width of the sprite. Accepts decimals. |
 | x | The x position where the sprite should be placed. |
 | y | The y position where the sprite should be placed. |
+
+## Example Code
+
+Example
+```
+sprBox1 = OryUICreateSprite("size:20,-1;color:231,76,60;offset:center;angle:45;position:50,50")
+sprBox2 = OryUICreateSprite("size:10,-1;color:230,126,34;offset:center")
+sprBox3 = OryUICreateSprite("size:5,-1;color:241,196,15;offset:center")
+sprBox4 = OryUICreateSprite("size:5,-1;color:241,196,15;offset:center")
+OryUIPinSpriteToCentreOfSprite(sprBox2, sprBox1, 0, 0)
+OryUIPinSpriteToCentreLeftOfSprite(sprBox3, sprBox2, 0, 0)
+OryUIPinSpriteToCentreRightOfSprite(sprBox4, sprBox2, 0, 0)
+
+do
+	angle# = angle# + 1
+	OryUIUpdateSprite(sprBox3, "angle:" + str(angle#))
+	OryUIUpdateSprite(sprBox3, "angle:" + str(angle#))
+	
+	Sync()
+loop
+```
