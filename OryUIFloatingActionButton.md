@@ -37,9 +37,9 @@ Updates a button. See Available Parameters section below for the options.
 ## Available Icons
 | Icon | Image |
 | :--- |:---|
-| add | |
-| camera | |
-| save | |
+| Add | |
+| Camera | |
+| Save | |
 
 ## Example Code
 
