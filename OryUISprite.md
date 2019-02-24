@@ -33,6 +33,9 @@ Pins sprite A to top left of sprite B.
 ### OryUIPinSpriteToTopRightOfSprite(spriteA, spriteB, offsetX#, offsetY#)
 Pins sprite A to top right of sprite B.
 
+### OryUIUpdateSprite(parameters$)
+Updates a specific sprite. See Available Parameters section below for the options.
+
 ## Available Parameters (all optional)
 
 | Parameter | Description |
