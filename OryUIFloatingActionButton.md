@@ -38,8 +38,8 @@ Updates a button. See Available Parameters section below for the options.
 | Icon | Image |
 | :--- |:---|
 | Add | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Add.png) |
-| Camera | |
-| Save | |
+| Camera | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Camera.png) |
+| Save | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Save.png) |
 
 ## Example Code
 
