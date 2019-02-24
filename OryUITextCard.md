@@ -1,4 +1,21 @@
-### Available parameters (all optional)
+## Available Functions
+
+### OryUICreateTextCard(parameters$)
+Creates a text card and returns a text card ID. See Available Parameters section below for the options.
+
+### OryUIDeleteTextCard(textCardID)
+Deletes a text card.
+
+### OryUIGetTextCardHeight(textCardID)
+Returns the height of the text card.
+
+### OryUIGetTextCardWidth(textCardID)
+Returns the width of the text card.
+
+### OryUIUpdateTextCard(textCardID, parameters$)
+Updates a text card. See Available Parameters section below for the options.
+
+## Available Parameters (all optional)
 
 | Parameter | Description |
 | :--- |:---|
