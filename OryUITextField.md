@@ -1,4 +1,24 @@
-### Available parameters (all optional)
+## Available Functions
+
+### OryUICreateTextfield(parameters$)
+Creates a textfield and returns a textfield ID. See Available Parameters section below for the options.
+
+### OryUIDeleteTextfield(textfieldID)
+Deletes a textfield.
+
+### OryUIGetTextfieldHeight(textfieldID)
+Returns the height of the textfield.
+
+### OryUIGetTextfieldWidth(textfieldID)
+Returns the width of the textfield.
+
+### OryUIInsertTextfieldListener(textfieldID)
+Inserts a textfield listener. Required in order to show the line at the bottom of the textfield when focused, and to move the textfield label.
+
+### OryUIUpdateTextfield(textfieldID, parameters$)
+Updates a textfield. See Available Parameters section below for the options.
+
+## Available Parameters (all optional)
 
 | Parameter | Description |
 | :--- |:---|
