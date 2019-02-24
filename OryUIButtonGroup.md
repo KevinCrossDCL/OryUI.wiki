@@ -53,3 +53,61 @@ Updates a button group. See Available Parameters section below for the options.
 | width | The width of the button group. Accepts decimals. |
 | x | The x position where the button group should be placed. |
 | y | The y position where the button group should be placed. |
+
+## Example Code
+
+To create a default button group with no styling (this is just a container and has no buttons)
+```
+grpStatus = OryUICreateButtonGroup("")
+```
+
+To update an existing button group
+```
+OryUIUpdateButtonGroup(grpStatus, "width:90;offset:center;position:50,50;selectedColor:22,160,133,255;unselectedColor:149,165,166,255;depth:18")
+")
+```
+
+You can also create a button group with the required settings with the OryUICreateButtonGroup function
+```
+grpStatus = OryUICreateButtonGroup("width:90;offset:center;position:50,50;selectedColor:22,160,133,255;unselectedColor:149,165,166,255;depth:18")
+")
+```
+
+To add buttons to a button group. Each time a button is added that and all existing buttons in the group resize evenly
+```
+OryUIInsertButtonGroupItem(grpStatus, -1, "text:Available")
+OryUIInsertButtonGroupItem(grpStatus, -1, "text:Busy")
+OryUIInsertButtonGroupItem(grpStatus, -1, "text:Sleeping")
+OryUIInsertButtonGroupItem(grpStatus, -1, "text:Invisible")
+```
+
+A listener is required to listen for button presses and to change the selected value
+```
+OryUIInsertButtonGroupListener(grpStatus)
+```
+
+To check if specific button is selected
+```
+if (OryUIGetButtonGroupItemSelected(grpStatus) = 1)
+    print("Available Selected")
+endif
+```
+
+Full example
+```
+grpStatus = OryUICreateButtonGroup("width:90;offset:center;position:50,50;selectedColor:22,160,133,255;unselectedColor:149,165,166,255;depth:18")
+OryUIInsertButtonGroupItem(grpStatus, -1, "text:Available")
+OryUIInsertButtonGroupItem(grpStatus, -1, "text:Busy")
+OryUIInsertButtonGroupItem(grpStatus, -1, "text:Sleeping")
+OryUIInsertButtonGroupItem(grpStatus, -1, "text:Invisible")
+OryUISetButtonGroupItemSelected(grpStatus, 1)
+do
+    OryUIInsertButtonGroupListener(grpStatus)
+    if (OryUIGetButtonGroupItemSelected(grpStatus) = 1) then print("Available Selected")
+    if (OryUIGetButtonGroupItemSelected(grpStatus) = 2) then print("Busy Selected")
+    if (OryUIGetButtonGroupItemSelected(grpStatus) = 3) then print("Sleeping Selected")
+    if (OryUIGetButtonGroupItemSelected(grpStatus) = 4) then print("Invisible Selected")
+
+    Sync()
+loop
+```
