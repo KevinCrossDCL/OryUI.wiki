@@ -100,6 +100,7 @@ OryUIInsertButtonGroupItem(grpStatus, -1, "text:Busy")
 OryUIInsertButtonGroupItem(grpStatus, -1, "text:Sleeping")
 OryUIInsertButtonGroupItem(grpStatus, -1, "text:Invisible")
 OryUISetButtonGroupItemSelected(grpStatus, 1)
+
 do
     OryUIInsertButtonGroupListener(grpStatus)
     if (OryUIGetButtonGroupItemSelected(grpStatus) = 1) then print("Available Selected")
