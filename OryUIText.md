@@ -35,6 +35,6 @@ txtLoremIpsum = OryUICreateText("string:" + OryUIWrapText("Lorem ipsum dolor sit
 
 do
 
-	Sync()
+    Sync()
 loop
 ```
