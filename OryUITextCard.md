@@ -66,6 +66,6 @@ crdExample = OryUICreateTextCard("width:90;headerText:Lorem Ipsum;headerTextColo
 
 do
 
-	Sync()
+    Sync()
 loop
 ```
