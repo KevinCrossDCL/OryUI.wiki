@@ -65,10 +65,10 @@ OryUIPinSpriteToCentreLeftOfSprite(sprBox3, sprBox2, 0, 0)
 OryUIPinSpriteToCentreRightOfSprite(sprBox4, sprBox2, 0, 0)
 
 do
-	angle# = angle# + 1
-	OryUIUpdateSprite(sprBox3, "angle:" + str(angle#))
-	OryUIUpdateSprite(sprBox3, "angle:" + str(angle#))
+    angle# = angle# + 1
+    OryUIUpdateSprite(sprBox3, "angle:" + str(angle#))
+    OryUIUpdateSprite(sprBox3, "angle:" + str(angle#))
 	
-	Sync()
+    Sync()
 loop
 ```
