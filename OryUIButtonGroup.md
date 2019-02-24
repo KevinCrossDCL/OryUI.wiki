@@ -64,7 +64,6 @@ grpStatus = OryUICreateButtonGroup("")
 To update an existing button group
 ```
 OryUIUpdateButtonGroup(grpStatus, "width:90;offset:center;position:50,50;selectedColor:22,160,133,255;unselectedColor:149,165,166,255;depth:18")
-")
 ```
 
 You can also create a button group with the required settings with the OryUICreateButtonGroup function
