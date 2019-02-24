@@ -62,6 +62,13 @@ btnNext = OryUICreateButton("size:30,8;text:Next;textColor:255,255,255,255;textS
 
 To check if button released
 ```
+if (OryUIGetButtonReleased(btnNext))
+    Message("Button Released")
+endif
+```
+
+Example
+```
 btnNext = OryUICreateButton("size:30,8;text:Next;textColor:255,255,255,255;textSize:5;color:41,128,185;offset:center;position:50,50")
 
 do
