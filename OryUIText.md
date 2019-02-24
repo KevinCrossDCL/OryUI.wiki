@@ -62,8 +62,8 @@ txtSeconds = OryUICreateText("string:Seconds Running[colon];size:8;color:241,196
 OryUIPinTextToCentreOfSprite(txtName, sprBox, 0, 0)
 
 do
-	OryUIUpdateText(txtSeconds, "string:Seconds Running[colon] " + str(GetSeconds()))
-	Sync()
+    OryUIUpdateText(txtSeconds, "string:Seconds Running[colon] " + str(GetSeconds()))
+    Sync()
 loop
 ```
 
