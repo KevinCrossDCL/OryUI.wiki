@@ -1,10 +1,10 @@
 ## Available Functions
 
-### OryUIGetDraggingHorizontally()
-Returns whether or not the screen is being dragged horizontally.
+### OryUIGetSwipingHorizontally()
+Returns whether or not the user is swiping horizontally.
 
-### OryUIGetDraggingVertically()
-Returns whether or not the screen is being dragged vertically.
+### OryUIGetSwipingVertically()
+Returns whether or not the user is swiping vertically.
 
 ## Example Code
 
@@ -12,10 +12,9 @@ Example
 ```
 do
     OryUIStartTrackingTouch()
-	
-    if (OryUIGetDraggingVertically())
-        print("Dragging vertically")
-    endif
+
+	print("Swiping Horizontally:" + str(OryUIGetSwipingHorizontally()))
+	print("Swiping Vertically:" + str(OryUIGetSwipingVertically()))
 
     OryUIEndTrackingTouch()
 	
