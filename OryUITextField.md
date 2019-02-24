@@ -1,3 +1,7 @@
+```diff
+- OryUITextField also requires OryUIStartTrackingTouch() and OryUIEndTrackingTouch() to exist in the main do loop
+```
+
 ## Available Functions
 
 ### OryUICreateTextfield(parameters$)
@@ -36,3 +40,29 @@ Updates a textfield. See Available Parameters section below for the options.
 | width | The width of the textfield. Accepts decimals. |
 | x | The x position where the textfield should be placed. |
 | y | The y position where the textfield should be placed. |
+
+## Example Code
+
+To create a textfield
+```
+txtFldUsername = OryUICreateTextfield("labelText:Username;position:5,20;width:90")
+```
+
+Example
+```
+textfield1 = OryUICreateTextfield("position:11,20")
+textfield2 = OryUICreateTextfield("position:11,30;backgroundColor:255,255,255,255;strokeColor:58,128,113,255;labelText:Username")
+textfield3 = OryUICreateTextfield("position:11,40;backgroundColor:236,240,241,255;strokeColor:231,76,60,255;labelText:Location")
+ 
+do
+    OryUIStartTrackingTouch()
+	
+    OryUIInsertTextFieldListener(textfield1)
+    OryUIInsertTextFieldListener(textfield2)
+    OryUIInsertTextFieldListener(textfield3)
+
+    OryUIEndTrackingTouch()
+	
+    Sync()
+loop
+```
