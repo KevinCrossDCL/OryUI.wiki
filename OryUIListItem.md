@@ -31,3 +31,38 @@ Updates a specific list item in a list. See Available Parameters section below f
 | rightLine2TextColor | The colour of the text in line 2 on the right. Requires RGB values, or RGBA. Comma delimited. |
 | rightLine2TextColorID | The colour of the text in line 2 on the right. Requires a MakeColor() value/id. |
 | rightLine2TextSize | The size of the text in line 2 on the right. Accepts decimals. |
+
+## Example Code
+
+To create an empty list
+```
+listLog = OryUICreateList("")
+```
+
+To update an existing list
+```
+OryUIUpdateList(listLog, "noOfLeftLines:2;showLeftThumbnail:true;noOfRightLines:1;itemSize:100,8")
+```
+
+You can also create an empty list with the required settings with the OryUICreateList function
+```
+listLog = OryUICreateList("noOfLeftLines:2;showLeftThumbnail:true;noOfRightLines:1;itemSize:100,8")
+```
+
+To insert a new item at the end of the list
+```
+OryUIInsertListItem(listLog, -1, "leftLine1Text:Mum;leftLine2Text:Mobile;rightLine1Text:1d")
+```
+
+Example
+```
+listLog = OryUICreateList("noOfLeftLines:2;showLeftThumbnail:true;noOfRightLines:1;itemSize:100,8")
+OryUIInsertListItem(listLog, -1, "leftLine1Text:Mum;leftLine2Text:Mobile;rightLine1Text:1d")
+OryUIInsertListItem(listLog, -1, "leftLine1Text:George;leftLine2Text:Home;rightLine1Text:4d")
+OryUIInsertListItem(listLog, -1, "leftLine1Text:Sis;leftLine2Text:Mobile;rightLine1Text:4d")
+
+do
+
+    Sync()
+loop
+```
