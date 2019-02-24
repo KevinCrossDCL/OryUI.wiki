@@ -1,4 +1,42 @@
-### Available parameters (all optional)
+## Available Functions
+
+### OryUICreateText(parameters$)
+Creates a text item and returns a text ID. See Available Parameters section below for the options.
+
+### OryUIPinTextToBottomCentreOfSprite(textA, spriteB, offsetX#, offsetY#)
+Pins text A to the bottom center of sprite B.
+
+### OryUIPinTextToBottomLeftOfSprite(textA, spriteB, offsetX#, offsetY#)
+Pins text A to the bottom left of sprite B.
+
+### OryUIPinTextToBottomRightOfSprite(textA, spriteB, offsetX#, offsetY#)
+Pins text A to the bottom right of sprite B.
+
+### OryUIPinTextToCentreLeftOfSprite(textA, spriteB, offsetX#, offsetY#)
+Pins text A to centre left of sprite B.
+
+### OryUIPinTextToCentreOfSprite(textA, spriteB, offsetX#, offsetY#)
+Pins text A to centre of sprite B.
+
+### OryUIPinTextToCentreRightOfSprite(textA, spriteB, offsetX#, offsetY#)
+Pins text A to centre right of sprite B.
+
+### OryUIPinTextToTopCentreOfSprite(textA, spriteB, offsetX#, offsetY#)
+Pins text A to top centre of sprite B.
+
+### OryUIPinTextToTopLeftOfSprite(textA, spriteB, offsetX#, offsetY#)
+Pins text A to top left of sprite B.
+
+### OryUIPinTextToTopRightOfSprite(textA, spriteB, offsetX#, offsetY#)
+Pins text A to top right of sprite B.
+
+### OryUIUpdateText(textID, parameters$)
+Updates a specific text item. See Available Parameters section below for the options.
+
+### OryUIWrapText(text$, textSize#, wrapWidth#)
+Will wrap text to the desired width.
+
+## Available Parameters (all optional)
 
 | Parameter | Description |
 | :--- |:---|
