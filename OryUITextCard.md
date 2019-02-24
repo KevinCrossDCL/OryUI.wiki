@@ -42,3 +42,30 @@ Updates a text card. See Available Parameters section below for the options.
 | width | The width of the card. Accepts decimals. |
 | x | The x position where the card should be placed. |
 | y | The y position where the card should be placed. |
+
+## Example Code
+
+To create an empty card with no styling
+```
+crdExample = OryUICreateTextCard("")
+```
+
+To update an existing button
+```
+OryUIUpdateTextCard(crdExample, "width:90;headerText:Lorem Ipsum;headerTextColor:41,128,185;headerTextSize:4;headerTextAlignment:center;supportingText:" + OryUIWrapText("Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin tortor arcu, interdum ac interdum eget, feugiat sed odio. Proin eu risus bibendum, varius turpis nec, euismod odio. Aliquam vel tortor erat. In hac habitasse platea dictumst. Ut in eros ut erat scelerisque sodales a eu diam. Ut sit amet libero dui. Morbi faucibus magna vel tortor porttitor, quis porta augue venenatis.", 3, 86) + ";supportingTextSize:3;position:5,10;authoHeight:true")
+```
+
+You can also create a text card with the required settings with the OryUICreateTextCard function
+```
+crdExample = OryUICreateTextCard("width:90;headerText:Lorem Ipsum;headerTextColor:41,128,185;headerTextSize:4;headerTextAlignment:center;supportingText:" + OryUIWrapText("Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin tortor arcu, interdum ac interdum eget, feugiat sed odio. Proin eu risus bibendum, varius turpis nec, euismod odio. Aliquam vel tortor erat. In hac habitasse platea dictumst. Ut in eros ut erat scelerisque sodales a eu diam. Ut sit amet libero dui. Morbi faucibus magna vel tortor porttitor, quis porta augue venenatis.", 3, 86) + ";supportingTextSize:3;position:5,10;authoHeight:true")
+```
+
+Example
+```
+crdExample = OryUICreateTextCard("width:90;headerText:Lorem Ipsum;headerTextColor:41,128,185;headerTextSize:4;headerTextAlignment:center;supportingText:" + OryUIWrapText("Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin tortor arcu, interdum ac interdum eget, feugiat sed odio. Proin eu risus bibendum, varius turpis nec, euismod odio. Aliquam vel tortor erat. In hac habitasse platea dictumst. Ut in eros ut erat scelerisque sodales a eu diam. Ut sit amet libero dui. Morbi faucibus magna vel tortor porttitor, quis porta augue venenatis.", 3, 86) + ";supportingTextSize:3;position:5,10;authoHeight:true")
+
+do
+
+	Sync()
+loop
+```
