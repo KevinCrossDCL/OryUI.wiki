@@ -70,7 +70,6 @@ OryUIUpdateButtonGroup(grpStatus, "width:90;offset:center;position:50,50;selecte
 You can also create a button group with the required settings with the OryUICreateButtonGroup function
 ```
 grpStatus = OryUICreateButtonGroup("width:90;offset:center;position:50,50;selectedColor:22,160,133,255;unselectedColor:149,165,166,255;depth:18")
-")
 ```
 
 To add buttons to a button group. Each time a button is added that and all existing buttons in the group resize evenly
