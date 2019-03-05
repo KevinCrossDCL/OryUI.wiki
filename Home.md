@@ -4,6 +4,7 @@ Here you will find details for each of the UI components that's currently availa
 
 * [OryUIButton](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIButton)
 * [OryUIButtonGroup](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIButtonGroup)
+* [OryUIEditAvatarScreen](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIEditAvatarScreen)
 * [OryUIFloatingActionButton](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIFloatingActionButton)
 * [OryUIList](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIList)
 * [OryUIListItem](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIListItem)
