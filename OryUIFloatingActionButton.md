@@ -12,6 +12,9 @@ Returns whether or not the floating action button is being pressed.
 ### OryUIGetFloatingActionButtonReleased(floatingActionButtonID)
 Returns whether or not the floating action button was released.
 
+### OryUIGetFloatingActionButtonVisible(floatingActionButtonID)
+Returns whether or not the floating action button is visible.
+
 ### OryUIHideFloatingActionButton(floatingActionButtonID)
 Hides the floating action button off screen.
 
@@ -38,7 +41,12 @@ Updates a button. See Available Parameters section below for the options.
 | Icon | Image |
 | :--- |:---|
 | Add | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Add.png) |
+| Back |  |
 | Camera | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Camera.png) |
+| Delete |  |
+| Menu |  |
+| Profile |  |
+| Refresh |  |
 | Save | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Save.png) |
 
 ## Example Code
