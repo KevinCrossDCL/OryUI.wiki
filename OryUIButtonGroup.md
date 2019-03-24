@@ -10,7 +10,10 @@ Deletes a button group.
 Returns the height of the button group.
 
 ### OryUIGetButtonGroupItemCount(buttonGroupID)
-Returns the number of buttons in the group.
+Returns the number of buttons in the button group.
+
+### OryUIGetButtonGroupItemHeight(buttonGroupID, itemID)
+Returns the height of the button in the button group.
 
 ### OryUIGetButtonGroupItemPressed(buttonGroupID, itemID)
 Returns whether or not a specific button in the button group is being pressed.
@@ -21,11 +24,20 @@ Returns whether or not a specific button in the button group was released.
 ### OryUIGetButtonGroupItemSelected(buttonGroupID)
 Returns the button number (itemID) that is selected.
 
+### OryUIGetButtonGroupItemWidth(buttonGroupID, itemID)
+Returns the width of the button in the button group.
+
+### OryUIGetButtonGroupWidth(buttonGroupID)
+Returns the width of the button group.
+
 ### OryUIInsertButtonGroupItem(buttonGroupID, index, parameters$)
 Inserts a button into the button group at the chosen location. At the moment -1 is the only accepted index, which will put a new button at the end of the list.
 
 ### OryUIInsertButtonGroupListener(buttonGroupID)
-Required to update the selected and unselected styling to each button in the group.
+Required to update the selected and unselected styling to each button in the button group.
+
+### OryUISetButtonGroupItemCount(buttonGroupID)
+Sets the number of buttons in the button group. Will remove or add buttons to the required amount.
 
 ### OryUISetButtonGroupItemSelected(buttonGroupID, itemID)
 Sets which button is selected in the button group i.e. setting one as selected by default.
@@ -41,12 +53,14 @@ Updates a button group. See Available Parameters section below for the options.
 | height | The height of the button group. Accepts decimals. |
 | offset | The x and y position where the offset should be placed, comma delimited. Also accepts a single value 'center'. Accepts decimals. |
 | position | The x and y position where the button group should be placed, comma delimited. |
-| selectedText | The text shown on the button if selected. |
 | selectedTextBold | If the text is bold when button selected. Accepts the values true, false, 0, and 1. |
 | selectedTextColor | The colour of the button text if selected. Requires RGB values, or RGBA. Comma delimited. |
 | selectedTextSize | The size of the button text if selected. Accepts decimals. |
 | size | The width and height of the button group, comma delimited. Also accepts -1 in either one to create a square button. Accepts decimals. |
-| unselectedText | The text shown on the button if unselected. |
+| text | The text shown on the button. |
+| textBold | If the text is bold. Accepts the values true, false, 0, and 1. |
+| textColor | The colour of the button text. Requires RGB values, or RGBA. Comma delimited. |
+| textSize | The size of the button text. Accepts decimals. |
 | unselectedTextBold | If the text is bold when button unselected. Accepts the values true, false, 0, and 1. |
 | unselectedTextColor | The colour of the button text if unselected. Requires RGB values, or RGBA. Comma delimited. |
 | unselectedTextSize | The size of the button text if unselected. Accepts decimals. |
