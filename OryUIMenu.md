@@ -18,7 +18,7 @@ Returns the width of the text card.
 ### OryUIGetMenuItemReleasedByIndex(menuID, itemID)
 Returns whether or not a specific index in the menu was released.
 
-### OryUIGetMenuItemReleasedByName(menuID, itemID)
+### OryUIGetMenuItemReleasedByName(menuID, itemName$)
 Returns whether or not a specific name in the menu was released.
 
 ### OryUIGetMenuItemReleasedIndex(menuID)
@@ -33,10 +33,10 @@ Hides the menu.
 ### OryUIInsertMenuItem(menuID, index, parameters$)
 Inserts an item into the menu at the chosen location. At the moment -1 is the only accepted index, which will put a new item at the end of the list.
 
-### OryUIInsertMenuListener(buttonGroupID)
+### OryUIInsertMenuListener(menuID)
 Required to register menu activity.
 
-### OryUISetMenuItemCount(buttonGroupID)
+### OryUISetMenuItemCount(menuID)
 Sets the number of items in the menu. Will remove or add items to the required amount.
 
 ### OryUIShowMenu(menuID)
