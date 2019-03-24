@@ -27,7 +27,7 @@ Sets the number of tabs in the tabs component. Will remove or add tabs to the re
 ### OryUIUpdateTabs(tabsID, parameters$)
 Updates a tabs component. See Available Parameters section below for the options.
 
-### OryUIUpdateTabsButton(tabsID, buttonID, parameters$)
+### OryUIUpdateTabsButton(tabsID, tabID, parameters$)
 Updates a specific tab in a tabs component. See Available Parameters section below for the options.
 
 ## Available Parameters (all optional)
