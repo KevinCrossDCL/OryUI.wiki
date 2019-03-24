@@ -45,6 +45,9 @@ Sets which button is selected in the button group i.e. setting one as selected b
 ### OryUIUpdateButtonGroup(buttonGroupID, parameters$)
 Updates a button group. See Available Parameters section below for the options.
 
+### OryUIUpdateButtonGroupItem(buttonGroupID, itemID, parameters$)
+Updates a specific button in a button group. See Available Parameters section below for the options.
+
 ## Available Parameters (all optional)
 
 | Parameter | Description |
