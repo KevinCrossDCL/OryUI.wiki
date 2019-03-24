@@ -9,6 +9,7 @@ Here you will find details for each of the UI components that's currently availa
 * [OryUIList](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIList)
 * [OryUIListItem](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIListItem)
 * [OryUIMenu](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIMenu)
+* [OryUIProgressIndicator](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIProgressIndicator)
 * [OryUISprite](https://github.com/KevinCrossDCL/OryUI/wiki/OryUISprite)
 * [OryUIText](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIText)
 * [OryUITextCard](https://github.com/KevinCrossDCL/OryUI/wiki/OryUITextCard)
