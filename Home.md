@@ -8,6 +8,7 @@ Here you will find details for each of the UI components that's currently availa
 * [OryUIFloatingActionButton](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIFloatingActionButton)
 * [OryUIList](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIList)
 * [OryUIListItem](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIListItem)
+* [OryUIMenu](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIMenu)
 * [OryUISprite](https://github.com/KevinCrossDCL/OryUI/wiki/OryUISprite)
 * [OryUIText](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIText)
 * [OryUITextCard](https://github.com/KevinCrossDCL/OryUI/wiki/OryUITextCard)
