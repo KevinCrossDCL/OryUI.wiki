@@ -12,6 +12,12 @@ Returns whether or not the user is swiping horizontally.
 ### OryUIGetSwipingVertically()
 Returns whether or not the user is swiping vertically.
 
+### OryUISetScreenScrollLimits(minX, maxX, minY, maxY)
+Will restrict screen scrolling between the min and max x and y parameters.
+
+### OryUISetScreenZoomLimits(minZoom, maxZoom)
+Will restrict screen zooming between the min and max zoom parameters.
+
 ## Example Code
 
 Example
