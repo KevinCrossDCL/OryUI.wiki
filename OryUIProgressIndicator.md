@@ -1,7 +1,7 @@
 ## Available Functions
 
 ### OryUIAnimateProgressIndicator(progressID)
-Required for indertiminate progress indicators. It will animate the progress bar by growing and shrinking it, as well as moving it at different speeds.
+Required for indeterminate progress indicators. It will animate the progress bar by growing and shrinking it, as well as moving it at different speeds.
 
 ### OryUICreateProgressIndicator(parameters$)
 Creates a progress indicator and returns a progress indicator ID. See Available Parameters section below for the options.
@@ -29,7 +29,7 @@ Updates a progress indicator. See Available Parameters section below for the opt
 | height | The height of the progress indicator. Accepts decimals. |
 | offset | The x and y position where the offset should be placed, comma delimited. Also accepts a single value 'center'. Accepts decimals. |
 | position | The x and y position where the progress indicator should be placed, comma delimited. |
-| progressType | Either "Determinate" or "Indeterminate". Determinate (default) is used to show the status of a process. Indertiminate is used when you don't know how long the process will take (requires OryUIAnimateProgressIndicator) |
+| progressType | Either "Determinate" or "Indeterminate". Determinate (default) is used to show the status of a process. Indeterminate is used when you don't know how long the process will take (requires OryUIAnimateProgressIndicator) |
 | size | The width and height of the progress indicator, comma delimited. Also accepts -1 in either one to create a square button. Accepts decimals. |
 | width | The width of the progress indicator. Accepts decimals. |
 | x | The x position where the progress indicator should be placed. |
