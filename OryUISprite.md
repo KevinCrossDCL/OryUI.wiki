@@ -51,6 +51,7 @@ Updates a specific sprite. See Available Parameters section below for the option
 | offset | The x and y position where the offset should be placed, comma delimited. Also accepts a single value 'center'. Accepts decimals. |
 | position | The x and y position where the sprite should be placed, comma delimited. |
 | size | The width and height of the sprite, comma delimited. Also accepts -1 in either one to create a square sprite. Accepts decimals. |
+| spriteShader | Apply a sprite shader to the sprite. Requires a LoadSpriteShader() value/id. |
 | width | The width of the sprite. Accepts decimals. |
 | x | The x position where the sprite should be placed. |
 | y | The y position where the sprite should be placed. |
@@ -70,7 +71,7 @@ OryUIPinSpriteToCentreRightOfSprite(sprBox4, sprBox2, 0, 0)
 do
     angle# = angle# + 1
     OryUIUpdateSprite(sprBox3, "angle:" + str(angle#))
-    OryUIUpdateSprite(sprBox3, "angle:" + str(angle#))
+    OryUIUpdateSprite(sprBox4, "angle:" + str(angle#))
 	
     Sync()
 loop
