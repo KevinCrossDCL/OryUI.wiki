@@ -40,7 +40,7 @@ Updates a progress indicator. See Available Parameters section below for the opt
 Example
 ```
 progressBar1 = OryUICreateProgressIndicator("color:255,0,0;size:50,2;offset:center;position:50,40")
-progressBar2 = OryUICreateProgressIndicator("progressType:indertiminate;color:0,0,255;size:50,1;offset:center;position:50,60")
+progressBar2 = OryUICreateProgressIndicator("progressType:indeterminate;color:0,0,255;size:50,1;offset:center;position:50,60")
 progress# = 0
 
 do
