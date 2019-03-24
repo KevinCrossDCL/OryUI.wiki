@@ -18,6 +18,12 @@ Returns whether or not the button was released.
 ### OryUIGetButtonWidth(buttonID)
 Returns the width of the button.
 
+### OryUIGetButtonX(buttonID)
+Returns the x position of the button.
+
+### OryUIGetButtonY(buttonID)
+Returns the y position of the button.
+
 ### OryUIUpdateButton(buttonID, parameters$)
 Updates a button. See Available Parameters section below for the options.
 
