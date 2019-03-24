@@ -45,6 +45,7 @@ progress# = 0
 
 do
     progress# = progress# + 0.5
+    if (progress# > 100) then progress# = 0
     OryUISetProgressIndicatorPercentage(progressBar1, progress#)
     OryUIAnimateProgressIndicator(progressBar2)
     Sync()
