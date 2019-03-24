@@ -33,6 +33,7 @@ Updates a button. See Available Parameters section below for the options.
 | depth | The depth of the button. |
 | icon | The icon to show on the button. See below for available icons. |
 | iconColor | The colour of the icon. Requires RGB values, or RGBA. Comma delimited. |
+| iconID | Apply a custom icon to the button. Requires a LoadImage() value/id. |
 | mini | If a mini version of the floating action button should be used. Accepts the values true, false, 0, and 1. |
 | placement | Where to place on the screen or the sprite attached to. Accepts the values bottomLeft, bottomCenter, and bottomRight. More to come. |
 | shadow | If a shadow should be shown below the button. Accepts the values true, false, 0, and 1. |
@@ -41,12 +42,12 @@ Updates a button. See Available Parameters section below for the options.
 | Icon | Image |
 | :--- |:---|
 | Add | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Add.png) |
-| Back |  |
+| Back | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Back.png) |
 | Camera | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Camera.png) |
-| Delete |  |
-| Menu |  |
-| Profile |  |
-| Refresh |  |
+| Delete | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Delete.png) |
+| Menu | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Menu.png) |
+| Profile | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Profile.png) |
+| Refresh | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Refresh.png) |
 | Save | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Save.png) |
 
 ## Example Code
