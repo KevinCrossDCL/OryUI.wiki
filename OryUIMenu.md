@@ -39,8 +39,8 @@ Required to register menu activity.
 ### OryUISetMenuItemCount(menuID)
 Sets the number of items in the menu. Will remove or add items to the required amount.
 
-### OryUIShowMenu(menuID)
-Shows the menu.
+### OryUIShowMenu(menuID, x#, y#)
+Shows the menu at positon x and y. It will reposition itself to remain inside the screen.
 
 ### OryUIUpdateMenu(menuID, parameters$)
 Updates a menu. See Available Parameters section below for the options.
