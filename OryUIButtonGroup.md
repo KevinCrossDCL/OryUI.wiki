@@ -15,14 +15,29 @@ Returns the number of buttons in the button group.
 ### OryUIGetButtonGroupItemHeight(buttonGroupID, itemID)
 Returns the height of the button in the button group.
 
-### OryUIGetButtonGroupItemPressed(buttonGroupID, itemID)
+### OryUIGetButtonGroupItemPressedByIndex(buttonGroupID, itemID)
 Returns whether or not a specific button in the button group is being pressed.
 
-### OryUIGetButtonGroupItemReleased(buttonGroupID, itemID)
+### OryUIGetButtonGroupItemPressedByName(buttonGroupID, itemName$)
+Returns whether or not a specific button in the button group is being pressed.
+
+### OryUIGetButtonGroupItemReleasedByIndex(buttonGroupID, itemID)
 Returns whether or not a specific button in the button group was released.
 
-### OryUIGetButtonGroupItemSelected(buttonGroupID)
+### OryUIGetButtonGroupItemReleasedByName(buttonGroupID, itemName$)
+Returns whether or not a specific button in the button group was released.
+
+### OryUIGetButtonGroupItemReleasedIndex(buttonGroupID)
+Returns the button number (itemID) that was released.
+
+### OryUIGetButtonGroupItemReleasedName(buttonGroupID)
+Returns the button name (itemID) that was released.
+
+### OryUIGetButtonGroupItemSelectedIndex(buttonGroupID)
 Returns the button number (itemID) that is selected.
+
+### OryUIGetButtonGroupItemSelectedName(buttonGroupID)
+Returns the button name (itemName$) that is selected.
 
 ### OryUIGetButtonGroupItemWidth(buttonGroupID, itemID)
 Returns the width of the button in the button group.
@@ -39,7 +54,10 @@ Required to update the selected and unselected styling to each button in the but
 ### OryUISetButtonGroupItemCount(buttonGroupID)
 Sets the number of buttons in the button group. Will remove or add buttons to the required amount.
 
-### OryUISetButtonGroupItemSelected(buttonGroupID, itemID)
+### OryUISetButtonGroupItemSelectedByIndex(buttonGroupID, itemID)
+Sets which button is selected in the button group i.e. setting one as selected by default.
+
+### OryUISetButtonGroupItemSelectedByName(buttonGroupID, itemName$)
 Sets which button is selected in the button group i.e. setting one as selected by default.
 
 ### OryUIUpdateButtonGroup(buttonGroupID, parameters$)
@@ -54,6 +72,11 @@ Updates a specific button in a button group. See Available Parameters section be
 | :--- |:---|
 | depth | The depth of the button group. |
 | height | The height of the button group. Accepts decimals. |
+| icon | The icon to show on the button. |
+| iconID | Apply a custom icon to the button. Requires a LoadImage() value/id. |
+| iconPlacement | The position to place the icon when text is also on the button. Accepts the values left, right, top and bottom. |
+| iconSize | The width and height of the icon, comma delimited. Also accepts -1 in either one to create a square icon. Accepts decimals. |
+| name | The name/id to give to the button. |
 | offset | The x and y position where the offset should be placed, comma delimited. Also accepts a single value 'center'. Accepts decimals. |
 | position | The x and y position where the button group should be placed, comma delimited. |
 | selectedTextBold | If the text is bold when button selected. Accepts the values true, false, 0, and 1. |
@@ -115,14 +138,14 @@ OryUIInsertButtonGroupItem(grpStatus, -1, "text:Available")
 OryUIInsertButtonGroupItem(grpStatus, -1, "text:Busy")
 OryUIInsertButtonGroupItem(grpStatus, -1, "text:Sleeping")
 OryUIInsertButtonGroupItem(grpStatus, -1, "text:Invisible")
-OryUISetButtonGroupItemSelected(grpStatus, 1)
+OryUISetButtonGroupItemSelectedByIndex(grpStatus, 1)
 
 do
     OryUIInsertButtonGroupListener(grpStatus)
-    if (OryUIGetButtonGroupItemSelected(grpStatus) = 1) then print("Available Selected")
-    if (OryUIGetButtonGroupItemSelected(grpStatus) = 2) then print("Busy Selected")
-    if (OryUIGetButtonGroupItemSelected(grpStatus) = 3) then print("Sleeping Selected")
-    if (OryUIGetButtonGroupItemSelected(grpStatus) = 4) then print("Invisible Selected")
+    if (OryUIGetButtonGroupItemSelectedIndex(grpStatus) = 1) then print("Available Selected")
+    if (OryUIGetButtonGroupItemSelectedIndex(grpStatus) = 2) then print("Busy Selected")
+    if (OryUIGetButtonGroupItemSelectedIndex(grpStatus) = 3) then print("Sleeping Selected")
+    if (OryUIGetButtonGroupItemSelectedIndex(grpStatus) = 4) then print("Invisible Selected")
 
     Sync()
 loop
