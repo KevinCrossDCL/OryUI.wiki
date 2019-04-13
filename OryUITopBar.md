@@ -54,10 +54,12 @@ Updates a specific top bar action. See Available Parameters section below for th
 | depth | The depth of the top bar. |
 | extended | Will show a larger (height) top bar. Good for showing images in the background. Accepts the values true, false, 0, and 1. |
 | icon | The icon to show on the right side of the top bar. See below for available icons. |
+| iconID | Apply a custom icon on the right side of the top bar. Requires a LoadImage() value/id. |
 | iconColor | The colour of the icons on the top bar (including navigation icon). Requires RGB values, or RGBA. Comma delimited. |
 | iconColorID | The colour of the icons on the top bar. Requires a MakeColor() value/id. |
 | imageID | Apply an image to the whole top bar background. Requires a LoadImage() value/id. |
 | navigationIcon | The icon to show on the left side of the top bar. See below for available icons. |
+| navigationIconID | Apply a custom icon on the left side of the top bar. Requires a LoadImage() value/id. |
 | position | The x and y position where the top bar should be placed, comma delimited. |
 | text | The text shown on the top bar. |
 | textAlignment	| The alignment of the text. Accepts left, center, and right. Also accepts the numeric values 0, 1, and 2. |
