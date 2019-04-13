@@ -113,6 +113,7 @@ dialog = OryUICreateDialog("color:255,234,167,255;titleText:Use Lorem Ipsum?;tit
 OryUIInsertDialogButton(dialog, -1, "textColor:214,48,49;color:253,203,110,255;text:No")
 OryUIInsertDialogButton(dialog, -1, "textColor:214,48,49;color:253,203,110,255;text:Not Sure")
 OryUIInsertDialogButton(dialog, -1, "textColor:214,48,49;color:253,203,110,255;text:Yes")
+OryUIShowDialog(dialog)
 
 do
     OryUIStartTrackingTouch()
@@ -129,12 +130,12 @@ Example 3
 ```
 imgBackground = LoadImage("paper-texture.jpg")
 dialog = OryUICreateDialog("titleText:Buy coins?;image:" + str(imgBackground) + ";supportingText:Coins help you get further than your friends and buys us coffees...;stackButtons:true;autoHeight:true")
-OryUIInsertDialogButton(dialog3, -1, "color:255,255,255,128;text:Buy 500 coins £1.99")
-OryUIInsertDialogButton(dialog3, -1, "color:255,255,255,128;text:Buy 5,000 coins £4.99")
-OryUIInsertDialogButton(dialog3, -1, "color:255,255,255,128;text:Buy 10,000 coins £7.99")
-OryUIInsertDialogButton(dialog3, -1, "color:255,255,255,128;text:Buy 100,000 coins £19.99")
-OryUIInsertDialogButton(dialog3, -1, "color:255,255,255,128;text:No thanks")
-OryUIShowDialog(dialog3)
+OryUIInsertDialogButton(dialog, -1, "color:255,255,255,128;text:Buy 500 coins £1.99")
+OryUIInsertDialogButton(dialog, -1, "color:255,255,255,128;text:Buy 5,000 coins £4.99")
+OryUIInsertDialogButton(dialog, -1, "color:255,255,255,128;text:Buy 10,000 coins £7.99")
+OryUIInsertDialogButton(dialog, -1, "color:255,255,255,128;text:Buy 100,000 coins £19.99")
+OryUIInsertDialogButton(dialog, -1, "color:255,255,255,128;text:No thanks")
+OryUIShowDialog(dialog)
  
 do
     OryUIStartTrackingTouch()
