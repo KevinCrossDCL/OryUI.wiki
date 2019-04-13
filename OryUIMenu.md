@@ -12,9 +12,6 @@ Returns the height of the menu.
 ### OryUIGetMenuItemCount(menuID)
 Returns the number of items in the menu.
 
-### OryUIGetTextCardWidth(menuID)
-Returns the width of the text card.
-
 ### OryUIGetMenuItemReleasedByIndex(menuID, itemID)
 Returns whether or not a specific index in the menu was released.
 
@@ -26,6 +23,15 @@ Returns the index in the menu that was released.
 
 ### OryUIGetMenuItemReleasedName(menuID)
 Returns the name in the menu that was released.
+
+### OryUIGetMenuVisible(menuID)
+Returns whether or not the menu is visible.
+
+### OryUIGetMenuX(menuID)
+Returns the X position of the menu.
+
+### OryUIGetMenuY(menuID)
+Returns the Y position of the menu.
 
 ### OryUIHideMenu(menuID)
 Hides the menu.
