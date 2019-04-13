@@ -105,7 +105,7 @@ Updates a specific item in a navigation drawer. See Available Parameters section
 
 ## Example Code
 
-Example
+This example shows the same icon on the left because OryUI at the moment doesn't have many icons, but it should show clearly that any icons can be used.
 ```
 topBar = OryUICreateTopBar("navigationIcon:menu;text:OryUI Framework Demo;position:0,0;title:OryUI;depth:10")
  
@@ -146,4 +146,3 @@ do
     Sync()
 loop
 ```
-The above example shows the same icon on the left as OryUI at the moment doesn't have many icons, but it should show clearly that any icons can be used.
