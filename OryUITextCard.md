@@ -12,6 +12,12 @@ Returns the height of the text card.
 ### OryUIGetTextCardWidth(textCardID)
 Returns the width of the text card.
 
+### OryUIGetTextCardX(textCardID)
+Returns the X position of the text card.
+
+### OryUIGetTextCardY(textCardID)
+Returns the Y position of the text card.
+
 ### OryUIUpdateTextCard(textCardID, parameters$)
 Updates a text card. See Available Parameters section below for the options.
 
