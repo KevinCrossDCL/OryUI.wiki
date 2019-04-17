@@ -23,7 +23,7 @@ Updates a specific list item in a list. See Available Parameters section below f
 | leftThumbnailImageID | Apply an image to the left of the list item. Requires a LoadImage() value/id. |
 | noOfLeftLines | The number of lines on the left side of this list item only. Accepts 0, 1, or 2. |
 | noOfRightLines | The number of lines on the right side of this list item only. Accepts 0, 1, or 2. |
-| rightIcon | The icon to show on the right side of this list item only. See below for available icons. |
+| rightIcon | The icon to show on the right side of this list item only. See the list of [Available Icons](https://github.com/KevinCrossDCL/OryUI/wiki/Available-Icons) |
 | rightIconColor | The colour of the icon on the right side of this list item only. Requires RGB values, or RGBA. Comma delimited. |
 | rightIconID | Apply a custom icon on the right side of this list item only. Requires a LoadImage() value/id. |
 | rightLine1Text | The text shown in line 1 on the right. |
@@ -34,18 +34,6 @@ Updates a specific list item in a list. See Available Parameters section below f
 | rightLine2TextColor | The colour of the text in line 2 on the right. Requires RGB values, or RGBA. Comma delimited. |
 | rightLine2TextColorID | The colour of the text in line 2 on the right. Requires a MakeColor() value/id. |
 | rightLine2TextSize | The size of the text in line 2 on the right. Accepts decimals. |
-
-## Available Icons
-| Icon | Image |
-| :--- |:---|
-| Add | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Add.png) |
-| Back | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Back.png) |
-| Camera | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Camera.png) |
-| Delete | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Delete.png) |
-| Menu | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Menu.png) |
-| Profile | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Profile.png) |
-| Refresh | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Refresh.png) |
-| Save | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Save.png) |
 
 ## Example Code
 
