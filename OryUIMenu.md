@@ -64,12 +64,12 @@ Updates a specific item in a menu. See Available Parameters section below for th
 | iconColor | The colour of the left and right icons. Requires RGB values, or RGBA. Comma delimited. |
 | iconColorID | The colour of the left and right icons. Requires a MakeColor() value/id. |
 | itemSize | The width and height of each item in the menu, comma delimited. Accepts decimals. |
-| leftIcon | The icon to show on the left side of the menu item. See below for available icons. |
+| leftIcon | The icon to show on the left side of the menu item. See the list of [Available Icons](https://github.com/KevinCrossDCL/OryUI/wiki/Available-Icons) |
 | leftIconColor | The colour of the left icon. Requires RGB values, or RGBA. Comma delimited. |
 | leftIconColorID | The colour of the left icon. Requires a MakeColor() value/id. |
 | leftIconID | Apply a custom icon to the left side of the menu item. Requires a LoadImage() value/id. |
 | name | Assign the menu item a unique name. Used by OryUIGetMenuItemReleasedByName() and OryUIGetMenuItemReleasedName() |
-| rightIcon | The icon to show on the right side of the menu item. See below for available icons. |
+| rightIcon | The icon to show on the right side of the menu item. See the list of [Available Icons](https://github.com/KevinCrossDCL/OryUI/wiki/Available-Icons) |
 | rightIconColor | The colour of the right icon. Requires RGB values, or RGBA. Comma delimited. |
 | rightIconColorID | The colour of the right icon. Requires a MakeColor() value/id. |
 | rightIconID | Apply a custom icon to the right side of the menu item. Requires a LoadImage() value/id. |
@@ -81,18 +81,6 @@ Updates a specific item in a menu. See Available Parameters section below for th
 | textColor | The colour of the text. Requires RGB values, or RGBA. Comma delimited. |
 | textColorID | The colour of the text. Requires a MakeColor() value/id. |
 | textSize | The size of the text. Accepts decimals. |
-
-## Available Icons
-| Icon | Image |
-| :--- |:---|
-| Add | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Add.png) |
-| Back | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Back.png) |
-| Camera | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Camera.png) |
-| Delete | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Delete.png) |
-| Menu | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Menu.png) |
-| Profile | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Profile.png) |
-| Refresh | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Refresh.png) |
-| Save | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Save.png) |
 
 ## Example Code
 
