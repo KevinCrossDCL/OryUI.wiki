@@ -72,7 +72,7 @@ Updates a specific button in a button group. See Available Parameters section be
 | :--- |:---|
 | depth | The depth of the button group. |
 | height | The height of the button group. Accepts decimals. |
-| icon | The icon to show on the button. |
+| icon | The icon to show on the button. See the list of [Available Icons](https://github.com/KevinCrossDCL/OryUI/wiki/Available-Icons) |
 | iconID | Apply a custom icon to the button. Requires a LoadImage() value/id. |
 | iconPlacement | The position to place the icon when text is also on the button. Accepts the values left, right, top and bottom. |
 | iconSize | The width and height of the icon, comma delimited. Also accepts -1 in either one to create a square icon. Accepts decimals. |
