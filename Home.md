@@ -2,6 +2,7 @@
 
 Here you will find details for each of the UI components that's currently available with OryUI, including a list of the parameters that are available for each one and some example usage code.
 
+* [Available Icons](https://github.com/KevinCrossDCL/OryUI/wiki/Available-Icons)
 * [OryUIButton](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIButton)
 * [OryUIButtonGroup](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIButtonGroup)
 * [OryUIDefaultSettings](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIDefaultSettings)
