@@ -53,12 +53,12 @@ Updates a specific top bar action. See Available Parameters section below for th
 | colorID | The colour of the top bar. Requires a MakeColor() value/id. |
 | depth | The depth of the top bar. |
 | extended | Will show a larger (height) top bar. Good for showing images in the background. Accepts the values true, false, 0, and 1. |
-| icon | The icon to show on the right side of the top bar. See below for available icons. |
+| icon | The icon to show on the right side of the top bar. See the list of [Available Icons](https://github.com/KevinCrossDCL/OryUI/wiki/Available-Icons) |
 | iconID | Apply a custom icon on the right side of the top bar. Requires a LoadImage() value/id. |
 | iconColor | The colour of the icons on the top bar (including navigation icon). Requires RGB values, or RGBA. Comma delimited. |
 | iconColorID | The colour of the icons on the top bar. Requires a MakeColor() value/id. |
 | imageID | Apply an image to the whole top bar background. Requires a LoadImage() value/id. |
-| navigationIcon | The icon to show on the left side of the top bar. See below for available icons. |
+| navigationIcon | The icon to show on the left side of the top bar. See the list of [Available Icons](https://github.com/KevinCrossDCL/OryUI/wiki/Available-Icons) |
 | navigationIconID | Apply a custom icon on the left side of the top bar. Requires a LoadImage() value/id. |
 | position | The x and y position where the top bar should be placed, comma delimited. |
 | text | The text shown on the top bar. |
@@ -67,18 +67,6 @@ Updates a specific top bar action. See Available Parameters section below for th
 | textColor | The colour of the button text. Requires RGB values, or RGBA. Comma delimited. |
 | x | The x position where the top bar should be placed. |
 | y | The y position where the top bar should be placed. |
-
-## Available Icons
-| Icon | Image |
-| :--- |:---|
-| Add | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Add.png) |
-| Back | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Back.png) |
-| Camera | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Camera.png) |
-| Delete | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Delete.png) |
-| Menu | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Menu.png) |
-| Profile | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Profile.png) |
-| Refresh | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Refresh.png) |
-| Save | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Save.png) |
 
 ## Example Code
 
