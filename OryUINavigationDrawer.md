@@ -82,8 +82,10 @@ Updates a specific item in a navigation drawer. See Available Parameters section
 | color	| The colour of the item in the navigation drawer. Requires RGB values, or RGBA. Comma delimited. |
 | colorID | The colour of the item in the navigation drawer. Requires a MakeColor() value/id. |
 | height | The height of the item in the navigation drawer. Accepts decimals. |
-| iconColor	| The colour of the icon on the item. Requires RGB values, or RGBA. Comma delimited. |
+| icon | The icon to show on the item. See the list of [Available Icons](https://github.com/KevinCrossDCL/OryUI/wiki/Available-Icons) |
+| iconColor | The colour of the icon on the item. Requires RGB values, or RGBA. Comma delimited. |
 | iconColorID | The colour of the icon on the item. Requires a MakeColor() value/id. |
+| iconID | Apply a custom icon to the button. Requires a LoadImage() value/id. |
 | imageID | Apply an image to the background of the item in the navigation drawer. Requires a LoadImage() value/id. |
 | itemType | The type of item to add to the menu. Accepts the values: divider, header, option, and subtitle. |
 | name | The name/id to give to the item in the navigation drawer. |
