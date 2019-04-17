@@ -41,7 +41,7 @@ Updates an input spinner. See Available Parameters section below for the options
 | activeButtonColorID | The colour of the buttons when active. Requires a MakeColor() value/id. |
 | activeIconColor | The colour of the button icons when active. Requires RGB values, or RGBA. Comma delimited. |
 | activeIconColorID | The colour of the button icons when active. Requires a MakeColor() value/id. |
-| addIcon | The icon to show on the add button. |
+| addIcon | The icon to show on the add button. See the list of [Available Icons](https://github.com/KevinCrossDCL/OryUI/wiki/Available-Icons) |
 | addIconID | Apply a custom icon to the add button. Requires a LoadImage() value/id. |
 | addIconSize | The width and height of the icon shown on the add button, comma delimited. Also accepts -1 in either one to create a square icon. Accepts decimals. |
 | autoCorrectIfOutOfRange | If true, the value in the input spinner textfield will change to the max or min value allowed when the textfield loses focus. |
@@ -62,7 +62,7 @@ Updates an input spinner. See Available Parameters section below for the options
 | position | The x and y position where the input spinner should be placed, comma delimited. |
 | size | The width and height of the input spinner, comma delimited. Also accepts -1 in either one to create a square button. Accepts decimals. |
 | step | The number the input spinner value increases or decreases by when the add and subtract buttons are pressed. |
-| subtractIcon | The icon to show on the subtract button. |
+| subtractIcon | The icon to show on the subtract button. See the list of [Available Icons](https://github.com/KevinCrossDCL/OryUI/wiki/Available-Icons) |
 | subtractIconID | Apply a custom icon to the subtract button. Requires a LoadImage() value/id. |
 | subtractIconSize | The width and height of the icon shown on the subtract button, comma delimited. Also accepts -1 in either one to create a square icon. Accepts decimals. |
 | textColor | The colour of the button text. Requires RGB values, or RGBA. Comma delimited. |
