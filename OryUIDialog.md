@@ -30,6 +30,9 @@ Returns the width of a specific button in the dialog.
 ### OryUIGetDialogHeight(dialogID)
 Returns the height of the dialog.
 
+### OryUIGetDialogChecked(dialogID)
+Returns whether or not the checkbox on the dialog is checked.
+
 ### OryUIGetDialogWidth(dialogID)
 Returns the width of the dialog.
 
@@ -59,6 +62,14 @@ Updates a specific button in a dialog. See Available Parameters section below fo
 | Parameter | Description |
 | :--- |:---|
 | autoHeight | If true the dialog will resize to fit the contents. Accepts the values true, false, 0, and 1. |
+| checkboxColor	| The colour of the checkbox on the dialog. Requires RGB values, or RGBA. Comma delimited. The same parameter can also be added to each button. |
+| checkboxColorID | The colour of the checkbox on the dialog. Requires a MakeColor() value/id. The same parameter can also be added to each button. |
+| checkboxText | The text shown besides the checkbox. |
+| checkboxTextBold | If the checkbox text is bold. Accepts the values true, false, 0, and 1. |
+| checkboxTextColor | The colour of the checkbox text. Requires RGB values, or RGBA. Comma delimited. |
+| checkboxTextColorID	| The colour of the checkbox text. Requires a MakeColor() value/id. |
+| checkboxTextSize | The size of the checkbox text. Accepts decimals. |
+| checkedImageID | The checked image ID. Requires a LoadImage() value/id. |
 | color	| The colour of the dialog. Requires RGB values, or RGBA. Comma delimited. The same parameter can also be added to each button. |
 | colorID | The colour of the dialog. Requires a MakeColor() value/id. The same parameter can also be added to each button. |
 | decisionRequired | If true the dialog won't disappear until a button is pressed. Accepts the values true, false, 0, and 1. |
@@ -67,6 +78,7 @@ Updates a specific button in a dialog. See Available Parameters section below fo
 | height | The height of the dialog. Accepts decimals. |
 | imageID | Apply an image to the whole dialog background. Requires a LoadImage() value/id. |
 | name | The name/id to give to a button in the dialog. |
+| showCheckbox | Whether or not to show a checkbox on the dialog. Accepts the values true, false, 0, and 1. |
 | size | The width and height of the dialog, comma delimited. Also accepts -1 in either one to create a square button. Accepts decimals. |
 | stackButtons | Will stack buttons vertically, with one button on each row. |
 | supportingText | The supporting text shown. |
@@ -85,6 +97,7 @@ Updates a specific button in a dialog. See Available Parameters section below fo
 | titleTextColor | The colour of the title text. Requires RGB values, or RGBA. Comma delimited. |
 | titleTextColorID	| The colour of the title text. Requires a MakeColor() value/id. |
 | titleTextSize | The size of the title text. Accepts decimals. |
+| uncheckedImageID | The unchecked image ID. Requires a LoadImage() value/id. |
 | width | The width of the dialog. Accepts decimals. |
 
 ## Example Code
