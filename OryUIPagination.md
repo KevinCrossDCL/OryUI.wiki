@@ -85,7 +85,7 @@ Updates a pagination element. See Available Parameters section below for the opt
 
 Example
 ```
-pagination = OryUICreatePagination("size:80,5;position:10,50;buttonMargin:0.2;color:52,73,94,255;inactiveTextColor:0,0,0,66;selectedColor:52,73,94,255;selectedTextColor:255,255,255,255;unselectedColor:255,255,255,255;unselectedTextColor:0,0,0,255;noOfPages:30;maxButtonsToDisplay:10;showSkipToEndButtons:false")
+pagination = OryUICreatePagination("position:0,20;noOfPages:49;maxButtonsToDisplay:9")
 
 do
     OryUIStartTrackingTouch()
