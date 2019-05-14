@@ -47,7 +47,6 @@ Updates a pagination element. See Available Parameters section below for the opt
 
 ## Available Parameters (all optional)
 
-### Main
 | Parameter | Description |
 | :--- |:---|
 | buttonMargin | The margin/spacing around each button in the pagination element. Accepts decimals. |
