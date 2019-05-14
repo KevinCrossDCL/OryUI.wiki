@@ -81,6 +81,8 @@ Updates a specific button in a button group. See Available Parameters section be
 | position | The x and y position where the button group should be placed, comma delimited. |
 | selectedColor | The colour of the button if selected. Requires RGB values, or RGBA. Comma delimited. |
 | selectedColorID | The colour of the button if selected. Requires a MakeColor() value/id. |
+| selectedIconColor | The colour of the button icon if selected. Requires RGB values, or RGBA. Comma delimited. |
+| selectedIconColorID | The colour of the button icon if selected. Requires a MakeColor() value/id. |
 | selectedTextBold | If the text is bold when button selected. Accepts the values true, false, 0, and 1. |
 | selectedTextColor | The colour of the button text if selected. Requires RGB values, or RGBA. Comma delimited. |
 | selectedTextSize | The size of the button text if selected. Accepts decimals. |
@@ -91,6 +93,8 @@ Updates a specific button in a button group. See Available Parameters section be
 | textSize | The size of the button text. Accepts decimals. |
 | unselectedColor | The colour of the button if unselected. Requires RGB values, or RGBA. Comma delimited. |
 | unselectedColorID | The colour of the button if unselected. Requires a MakeColor() value/id. |
+| unselectedIconColor | The colour of the button icon if unselected. Requires RGB values, or RGBA. Comma delimited. |
+| unselectedIconColorID | The colour of the button icon if unselected. Requires a MakeColor() value/id. |
 | unselectedTextBold | If the text is bold when button unselected. Accepts the values true, false, 0, and 1. |
 | unselectedTextColor | The colour of the button text if unselected. Requires RGB values, or RGBA. Comma delimited. |
 | unselectedTextSize | The size of the button text if unselected. Accepts decimals. |
