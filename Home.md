@@ -17,7 +17,7 @@ Here you will find details for each of the UI components that's currently availa
 * [OryUIPagination](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIPagination)
 * [OryUIProgressIndicator](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIProgressIndicator)
 * [OryUISprite](https://github.com/KevinCrossDCL/OryUI/wiki/OryUISprite)
-* [OryUITabs](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIText)
+* [OryUITabs](https://github.com/KevinCrossDCL/OryUI/wiki/OryUITabs)
 * [OryUIText](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIText)
 * [OryUITextCard](https://github.com/KevinCrossDCL/OryUI/wiki/OryUITextCard)
 * [OryUITextField](https://github.com/KevinCrossDCL/OryUI/wiki/OryUITextField)
