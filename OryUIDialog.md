@@ -33,6 +33,9 @@ Returns the height of the dialog.
 ### OryUIGetDialogChecked(dialogID)
 Returns whether or not the checkbox on the dialog is checked.
 
+### OryUIGetDialogVisible(dialogID)
+Returns whether or not the dialog is visible.
+
 ### OryUIGetDialogWidth(dialogID)
 Returns the width of the dialog.
 
