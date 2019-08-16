@@ -6,6 +6,15 @@ Creates a button and returns a button ID. See Available Parameters section below
 ### OryUIDeleteButton(buttonID)
 Deletes a button.
 
+### OryUIDisableButton(buttonID)
+Disables a button.
+
+### OryUIEnableButton(buttonID)
+Enables a button.
+
+### OryUIGetButtonHeld(buttonID)
+Returns whether or not the button is being held.
+
 ### OryUIGetButtonHeight(buttonID)
 Returns the height of the button.
 
