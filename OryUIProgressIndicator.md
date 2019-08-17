@@ -12,6 +12,9 @@ Deletes a progress indicator.
 ### OryUIGetProgressIndicatorHeight(progressID)
 Returns the height of the progress indicator.
 
+### OryUIGetProgressIndicatorPercentage(progressID)
+Returns the current percentage of the progress indicator.
+
 ### OryUIGetProgressIndicatorWidth(progressID)
 Returns the width of the progress indicator.
 
