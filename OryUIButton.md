@@ -40,20 +40,55 @@ Updates a button. See Available Parameters section below for the options.
 
 | Parameter | Description |
 | :--- |:---|
-| color | The colour of the button. Requires RGB values, or RGBA. Comma delimited. |
-| colorID | The colour of the button. Requires a MakeColor() value/id. |
+| angle | The angle of the button. |
+| color | The colour of the button. Will apply to enabled and disabled states. Requires RGB values, or RGBA. Comma delimited. |
+| colorID | The colour of the button. Will apply to enabled and disabled states. Requires a MakeColor() value/id. |
 | depth | The depth of the button. |
+| disabledColor | The colour of the button when disabled. Requires RGB values, or RGBA. Comma delimited. |
+| disabledColorID | The colour of the button when disabled. Requires a MakeColor() value/id. |
+| disabledIcon | The icon to show on the button when disabled. See the list of [Available Icons](https://github.com/KevinCrossDCL/OryUI/wiki/Available-Icons) |
+| disabledIconColor | The colour of the button icon when disabled. Requires RGB values, or RGBA. Comma delimited. |
+| disabledIconColorID | The colour of the button icon when disabled. Requires a MakeColor() value/id. |
+| disabledIconID | Apply a custom icon to the button when disabled. Requires a LoadImage() value/id. |
+| disabledIconPlacement | The position to place the icon when text is also on the button and button is disabled. Accepts the values left, right, top and bottom. |
+| disabledIconSize | The width and height of the icon when disabled, comma delimited. Also accepts -1 in either one to create a square icon. Accepts decimals. |
+| disabledImageID | Apply an image to the whole button background when disabled. Requires a LoadImage() value/id. |
+| disabledText | The text shown on the button when disabled. |
+| disabledTextAlignment | The alignment of the text when disabled. Accepts left, center, and right. Also accepts the numeric values 0, 1, and 2. |
+| disabledTextBold | If the text is bold when disabled. Accepts the values true, false, 0, and 1. |
+| disabledTextColor | The colour of the button text when disabled. Requires RGB values, or RGBA. Comma delimited. |
+| disabledTextSize | The size of the button text when disabled. Accepts decimals. |
+| enabledColor | The colour of the button when enabled. Requires RGB values, or RGBA. Comma delimited. |
+| enabledColorID | The colour of the button when enabled. Requires a MakeColor() value/id. |
+| enabledIcon | The icon to show on the button when enabled. See the list of [Available Icons](https://github.com/KevinCrossDCL/OryUI/wiki/Available-Icons) |
+| enabledIconColor | The colour of the button icon when enabled. Requires RGB values, or RGBA. Comma delimited. |
+| enabledIconColorID | The colour of the button icon when enabled. Requires a MakeColor() value/id. |
+| enabledIconID | Apply a custom icon to the button when enabled. Requires a LoadImage() value/id. |
+| enabledIconPlacement | The position to place the icon when text is also on the button and button is enabled. Accepts the values left, right, top and bottom. |
+| enabledIconSize | The width and height of the icon when enabled, comma delimited. Also accepts -1 in either one to create a square icon. Accepts decimals. |
+| enabledImageID | Apply an image to the whole button background when enabled. Requires a LoadImage() value/id. |
+| enabledText | The text shown on the button when enabled. |
+| enabledTextAlignment | The alignment of the text when enabled. Accepts left, center, and right. Also accepts the numeric values 0, 1, and 2. |
+| enabledTextBold | If the text is bold when enabled. Accepts the values true, false, 0, and 1. |
+| enabledTextColor | The colour of the button text when enabled. Requires RGB values, or RGBA. Comma delimited. |
+| enabledTextSize | The size of the button text when enabled. Accepts decimals. |
 | fixToScreen | Fixes the button to screen. |
 | height | The height of the button. Accepts decimals. |
-| imageID | Apply an image to the whole button background. Requires a LoadImage() value/id. |
+| icon | The icon to show on the button. Will apply to enabled and disabled states. See the list of [Available Icons](https://github.com/KevinCrossDCL/OryUI/wiki/Available-Icons) |
+| iconColor | The colour of the button icon. Will apply to enabled and disabled states. Requires RGB values, or RGBA. Comma delimited. |
+| iconColorID | The colour of the button icon. Will apply to enabled and disabled states. Requires a MakeColor() value/id. |
+| iconID | Apply a custom icon to the button. Will apply to enabled and disabled states. Requires a LoadImage() value/id. |
+| iconPlacement | The position to place the icon when text is also on the button. Will apply to enabled and disabled states. Accepts the values left, right, top and bottom. |
+| iconSize | The width and height of the icon, comma delimited. Will apply to enabled and disabled states. Also accepts -1 in either one to create a square icon. Accepts decimals. |
+| imageID | Apply an image to the whole button background. Will apply to enabled and disabled states. Requires a LoadImage() value/id. |
 | offset | The x and y position where the offset should be placed, comma delimited. Also accepts a single value 'center'. Accepts decimals. |
 | position | The x and y position where the button should be placed, comma delimited. |
 | size | The width and height of the button, comma delimited. Also accepts -1 in either one to create a square button. Accepts decimals. |
-| text | The text shown on the button. |
-| textAlignment | The alignment of the text. Accepts left, center, and right. Also accepts the numeric values 0, 1, and 2. |
-| textBold | If the text is bold. Accepts the values true, false, 0, and 1. |
-| textColor | The colour of the button text. Requires RGB values, or RGBA. Comma delimited. |
-| textSize | The size of the button text. Accepts decimals. |
+| text | The text shown on the button. Will apply to enabled and disabled states. |
+| textAlignment | The alignment of the text. Will apply to enabled and disabled states. Accepts left, center, and right. Also accepts the numeric values 0, 1, and 2. |
+| textBold | If the text is bold. Will apply to enabled and disabled states. Accepts the values true, false, 0, and 1. |
+| textColor | The colour of the button text. Will apply to enabled and disabled states. Requires RGB values, or RGBA. Comma delimited. |
+| textSize | The size of the button text. Will apply to enabled and disabled states. Accepts decimals. |
 | width | The width of the button. Accepts decimals. |
 | x | The x position where the button should be placed. |
 | y | The y position where the button should be placed. |
