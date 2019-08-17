@@ -1,16 +1,25 @@
 ## Available Functions
 
+### OryUIAnyInputSpinnerFocused()
+Returns whether or not any input spinner textfield has focus.
+
 ### OryUICreateInputSpinner(parameters$)
 Creates an input spinner and returns a input spinner ID. See Available Parameters section below for the options.
 
 ### OryUIDeleteInputSpinner(inputSpinnerID)
 Deletes an input spinner.
 
+### OryUIGetInputSpinnerFloat(inputSpinnerID)
+Returns the input spinner textfield value as a float.
+
 ### OryUIGetInputSpinnerHasFocus(inputSpinnerID)
 Returns whether or not the input spinner textfield has focus.
 
 ### OryUIGetInputSpinnerHeight(inputSpinnerID)
 Returns the height of the input spinner.
+
+### OryUIGetInputSpinnerInteger(inputSpinnerID)
+Returns the input spinner textfield value as an integer.
 
 ### OryUIGetInputSpinnerString(inputSpinnerID)
 Returns the value of the input spinner as a string.
