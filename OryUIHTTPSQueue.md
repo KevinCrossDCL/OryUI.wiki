@@ -3,6 +3,9 @@
 ### OryUIAddItemToHTTPSQueue(httpsQueueID, itemParameters$)
 Adds an item to the https queue.
 
+### OryUIClearHTTPSQueue(httpsQueueID)
+Clears all items from a https queue.
+
 ### OryUICreateHTTPSQueue(parameters$)
 Creates a https queue.
 
@@ -15,14 +18,17 @@ Returns the number of times the https queue has failed to gain a success respons
 ### OryUIGetHTTPSQueueItemCount(httpsQueueID)
 Returns the number of items in the https queue.
 
-### OryUIGetHTTPSQueueResponse(httpsQueueID)
-Returns the last https queue response.
+### OryUIGetHTTPSQueueRequestName(httpsQueueID)
+Returns the last successful https queue request name.
 
-### OryUIGetHTTPSQueueResponseCode(httpsQueueID)
-Returns the last https queue response code.
+### OryUIGetHTTPSQueueRequestResponse(httpsQueueID)
+Returns the last successful https queue response.
 
-### OryUIGetHTTPSQueueResponseScript(httpsQueueID)
-Returns the last https queue script name.
+### OryUIGetHTTPSQueueRequestResponseCode(httpsQueueID)
+Returns the last successful https queue response code.
+
+### OryUIGetHTTPSQueueRequestScript(httpsQueueID)
+Returns the last successful https queue script name.
 
 ### OryUIInsertHTTPSQueueListener(httpsQueueID)
 Required to control the https queue.
@@ -64,9 +70,9 @@ do
     // All of your main app code here.
     // ...
     OryUIInsertHTTPSQueueListener(queue)
-    if (OryUIGetHTTPSQueueScript(queue) = "app/getscoreboard.php")
+    if (OryUIGetHTTPSQueueRequestScript(queue) = "app/getscoreboard.php")
         ReceivedScoreBoardData()
-    elseif (OryUIGetHTTPSQueueScript(queue) = "app/updatescoreboard.php")
+    elseif (OryUIGetHTTPSQueueRequestScript(queue) = "app/updatescoreboard.php")
         // Score board updated
         // ... do something
     endif
