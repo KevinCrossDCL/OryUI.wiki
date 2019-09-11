@@ -46,25 +46,20 @@ Updates an input spinner. See Available Parameters section below for the options
 
 | Parameter | Description |
 | :--- |:---|
-| activeButtonColor | The colour of the buttons when active. Requires RGB values, or RGBA. Comma delimited. |
-| activeButtonColorID | The colour of the buttons when active. Requires a MakeColor() value/id. |
-| activeIconColor | The colour of the button icons when active. Requires RGB values, or RGBA. Comma delimited. |
-| activeIconColorID | The colour of the button icons when active. Requires a MakeColor() value/id. |
+| activeButtonColor | The colour of the buttons when active. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
+| activeIconColor | The colour of the button icons when active. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | addIcon | The icon to show on the add button. See the list of [Available Icons](https://github.com/KevinCrossDCL/OryUI/wiki/Available-Icons) |
 | addIconID | Apply a custom icon to the add button. Requires a LoadImage() value/id. |
 | addIconSize | The width and height of the icon shown on the add button, comma delimited. Also accepts -1 in either one to create a square icon. Accepts decimals. |
 | autoCorrectIfOutOfRange | If true, the value in the input spinner textfield will change to the max or min value allowed when the textfield loses focus. |
-| backgroundColor | The background colour of the input spinner. Requires RGB values, or RGBA. Comma delimited. |
-| backgroundColorID | The background colour of the input spinner. Requires a MakeColor() value/id. |
+| backgroundColor | The background colour of the input spinner. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | decimals | The number of decimals to show in the input spinner. |
 | defaultValue | The default value to show when the input spinner field is empty. |
 | depth | The depth of the inputSpinner. |
 | height | The height of the input spinner. Accepts decimals. |
 | inputText	| The text shown in the input spinner textfield. |
-| inactiveButtonColor | The colour of the buttons when inactive. Requires RGB values, or RGBA. Comma delimited. |
-| inactiveButtonColorID | The colour of the buttons when inactive. Requires a MakeColor() value/id. |
-| inactiveIconColor | The colour of the button icons when inactive. Requires RGB values, or RGBA. Comma delimited. |
-| inactiveIconColorID | The colour of the button icons when inactive. Requires a MakeColor() value/id. |
+| inactiveButtonColor | The colour of the buttons when inactive. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
+| inactiveIconColor | The colour of the button icons when inactive. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | max | The maximum value allowed in the input spinner. |
 | maxLength | The maximum number of characters allowed in the input spinner. |
 | min | The minimum value allowed in the input spinner. |
@@ -74,8 +69,7 @@ Updates an input spinner. See Available Parameters section below for the options
 | subtractIcon | The icon to show on the subtract button. See the list of [Available Icons](https://github.com/KevinCrossDCL/OryUI/wiki/Available-Icons) |
 | subtractIconID | Apply a custom icon to the subtract button. Requires a LoadImage() value/id. |
 | subtractIconSize | The width and height of the icon shown on the subtract button, comma delimited. Also accepts -1 in either one to create a square icon. Accepts decimals. |
-| textColor | The colour of the button text. Requires RGB values, or RGBA. Comma delimited. |
-| textColorID | The colour of the button text. Requires a MakeColor() value/id. |
+| textColor | The colour of the button text. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | textSize | The size of the button text. Accepts decimals. |
 | width | The width of the input spinner. Accepts decimals. |
 | x | The x position where the input spinner should be placed. |
