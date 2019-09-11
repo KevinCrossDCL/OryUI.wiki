@@ -34,14 +34,11 @@ Updates a specific tab in a tabs component. See Available Parameters section bel
 
 | Parameter | Description |
 | :--- |:---|
-| activeColor | The colour of the active line and text when tab is selected. Requires RGB values, or RGBA. Comma delimited. |
-| activeColorID | The colour of the active line and text when tab is selected. Requires a MakeColor() value/id. |
-| color | The colour of the tabs. Requires RGB values, or RGBA. Comma delimited. |
-| colorID | The colour of the tabs. Requires a MakeColor() value/id. |
+| activeColor | The colour of the active line and text when tab is selected. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
+| color | The colour of the tabs. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | depth | The depth of the tabs component. |
 | height | The height of the tabs component. Accepts decimals. |
-| inactiveColor | The colour of the text when tab is not selected. Requires RGB values, or RGBA. Comma delimited. |
-| inactiveColorID | The colour of the text when tab is not selected. Requires a MakeColor() value/id. |
+| inactiveColor | The colour of the text when tab is not selected. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | minPosition | The x and y position where the tabs component stops moving, comma delimited. |
 | position | The x and y position where the tabs component should be placed, comma delimited. |
 | size | The width and height of the tabs component, comma delimited. Also accepts -1 in either one to create a square button. Accepts decimals. |
