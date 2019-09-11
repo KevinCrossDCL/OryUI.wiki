@@ -65,16 +65,13 @@ Updates a specific button in a dialog. See Available Parameters section below fo
 | Parameter | Description |
 | :--- |:---|
 | autoHeight | If true the dialog will resize to fit the contents. Accepts the values true, false, 0, and 1. |
-| checkboxColor	| The colour of the checkbox on the dialog. Requires RGB values, or RGBA. Comma delimited. The same parameter can also be added to each button. |
-| checkboxColorID | The colour of the checkbox on the dialog. Requires a MakeColor() value/id. The same parameter can also be added to each button. |
+| checkboxColor	| The colour of the checkbox on the dialog. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | checkboxText | The text shown besides the checkbox. |
 | checkboxTextBold | If the checkbox text is bold. Accepts the values true, false, 0, and 1. |
-| checkboxTextColor | The colour of the checkbox text. Requires RGB values, or RGBA. Comma delimited. |
-| checkboxTextColorID	| The colour of the checkbox text. Requires a MakeColor() value/id. |
+| checkboxTextColor | The colour of the checkbox text. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | checkboxTextSize | The size of the checkbox text. Accepts decimals. |
 | checkedImageID | The checked image ID. Requires a LoadImage() value/id. |
-| color	| The colour of the dialog. Requires RGB values, or RGBA. Comma delimited. The same parameter can also be added to each button. |
-| colorID | The colour of the dialog. Requires a MakeColor() value/id. The same parameter can also be added to each button. |
+| color	| The colour of the dialog. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | decisionRequired | If true the dialog won't disappear until a button is pressed. Accepts the values true, false, 0, and 1. |
 | depth | The depth of the dialog. |
 | flexButtons | Will resize the buttons so that their widths are all equal on each row. |
@@ -87,18 +84,15 @@ Updates a specific button in a dialog. See Available Parameters section below fo
 | supportingText | The supporting text shown. |
 | supportingTextAlignment | The alignment of the supporting text. Accepts left, center, and right. Also accepts the numeric values 0, 1, and 2. |
 | supportingTextBold | If the supporting text is bold. Accepts the values true, false, 0, and 1. |
-| supportingTextColor | The colour of the supporting text. Requires RGB values, or RGBA. Comma delimited. |
-| supportingTextColorID	| The colour of the supporting text. Requires a MakeColor() value/id. |
+| supportingTextColor | The colour of the supporting text. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | supportingTextSize | The size of the supporting text. Accepts decimals. |
 | text | The text shown on the button. |
-| textColor | The colour of the text shown on the button. Requires RGB values, or RGBA. Comma delimited. |
-| textColorID | The colour of the text shown on the button. Requires a MakeColor() value/id. |
+| textColor | The colour of the text shown on the button. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | textSize | The size of the text shown on the button. Accepts decimals. |
 | titleText | The title text shown. |
 | titleTextAlignment | The alignment of the title text. Accepts left, center, and right. Also accepts the numeric values 0, 1, and 2. |
 | titleTextBold | If the title text is bold. Accepts the values true, false, 0, and 1. |
-| titleTextColor | The colour of the title text. Requires RGB values, or RGBA. Comma delimited. |
-| titleTextColorID	| The colour of the title text. Requires a MakeColor() value/id. |
+| titleTextColor | The colour of the title text. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | titleTextSize | The size of the title text. Accepts decimals. |
 | uncheckedImageID | The unchecked image ID. Requires a LoadImage() value/id. |
 | width | The width of the dialog. Accepts decimals. |
