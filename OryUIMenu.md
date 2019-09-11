@@ -58,28 +58,23 @@ Updates a specific item in a menu. See Available Parameters section below for th
 
 | Parameter | Description |
 | :--- |:---|
-| color | The colour of the menu. Requires RGB values, or RGBA. Comma delimited. |
-| colorID | The colour of the menu. Requires a MakeColor() value/id. |
+| color | The colour of the menu. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | depth | The depth of the menu. |
-| iconColor | The colour of the left and right icons. Requires RGB values, or RGBA. Comma delimited. |
-| iconColorID | The colour of the left and right icons. Requires a MakeColor() value/id. |
+| iconColor | The colour of the left and right icons. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | itemSize | The width and height of each item in the menu, comma delimited. Accepts decimals. |
 | leftIcon | The icon to show on the left side of the menu item. See the list of [Available Icons](https://github.com/KevinCrossDCL/OryUI/wiki/Available-Icons) |
-| leftIconColor | The colour of the left icon. Requires RGB values, or RGBA. Comma delimited. |
-| leftIconColorID | The colour of the left icon. Requires a MakeColor() value/id. |
+| leftIconColor | The colour of the left icon. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | leftIconID | Apply a custom icon to the left side of the menu item. Requires a LoadImage() value/id. |
 | name | Assign the menu item a unique name. Used by OryUIGetMenuItemReleasedByName() and OryUIGetMenuItemReleasedName() |
 | rightIcon | The icon to show on the right side of the menu item. See the list of [Available Icons](https://github.com/KevinCrossDCL/OryUI/wiki/Available-Icons) |
-| rightIconColor | The colour of the right icon. Requires RGB values, or RGBA. Comma delimited. |
-| rightIconColorID | The colour of the right icon. Requires a MakeColor() value/id. |
+| rightIconColor | The colour of the right icon. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | rightIconID | Apply a custom icon to the right side of the menu item. Requires a LoadImage() value/id. |
 | showLeftIcon | Shows a icon on the left if true. Accepts 0, 1, true, or false. |
 | showRightIcon | Shows a icon on the right if true. Accepts 0, 1, true, or false. |
 | text | The text shown in the menu item. |
 | textAlignment | The alignment of the text. Accepts left, center, and right. Also accepts the numeric values 0, 1, and 2. |
 | textBold | If the text is bold. Accepts the values true, false, 0, and 1. |
-| textColor | The colour of the text. Requires RGB values, or RGBA. Comma delimited. |
-| textColorID | The colour of the text. Requires a MakeColor() value/id. |
+| textColor | The colour of the text. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | textSize | The size of the text. Accepts decimals. |
 
 ## Example Code
