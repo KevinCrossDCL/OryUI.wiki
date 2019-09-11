@@ -41,8 +41,7 @@ Updates a specific sprite. See Available Parameters section below for the option
 | Parameter | Description |
 | :--- |:---|
 | angle | The angle of the sprite. |
-| color | The colour of the sprite. Requires RGB values, or RGBA. Comma delimited. |
-| colorID | The colour of the sprite. Requires a MakeColor() value/id. |
+| color | The colour of the sprite. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | depth | The depth of the sprite. |
 | fixToScreen | Fixes the sprite to the screen. |
 | group | The group number of the sprite. |
