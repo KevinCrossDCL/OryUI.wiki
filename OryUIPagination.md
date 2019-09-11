@@ -50,33 +50,28 @@ Updates a pagination component. See Available Parameters section below for the o
 | Parameter | Description |
 | :--- |:---|
 | buttonMargin | The margin/spacing around each button in the pagination component. Accepts decimals. |
-| color	| The colour of the pagination component. Requires RGB values, or RGBA. Comma delimited. |
-| colorID | The colour of the pagination component. Requires a MakeColor() value/id. |
+| color	| The colour of the pagination component. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | depth | The depth of the pagination component. |
 | fixToScreen | Fixes the pagination component to screen. |
 | height | The height of the pagination component. Accepts decimals. |
 | imageID | Apply an image to the whole pagination component background. Requires a LoadImage() value/id. |
-| inactiveColor	| The colour of the inactive buttons. Requires RGB values, or RGBA. Comma delimited. |
-| inactiveColorID | The colour of the inactive buttons in the pagination component. Requires a MakeColor() value/id. |
+| inactiveColor	| The colour of the inactive buttons. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | inactiveTextBold | If the inactive button text is bold. Accepts the values true, false, 0, and 1. |
-| inactiveTextColor | The colour of the inactive button text. Requires RGB values, or RGBA. Comma delimited. |
+| inactiveTextColor | The colour of the inactive button text. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | inactiveTextSize | The size of the inactive button text. Accepts decimals. |
 | maxButtonsToDisplay | The maximum number of buttons to show in the pagination component. There can be more pages than buttons. |
 | noOfPages | The number of pages in the pagination component. |
 | offset | The x and y position where the offset should be placed, comma delimited. Also accepts a single value 'center'. Accepts decimals. |
 | position | The x and y position where the template should be placed, comma delimited. |
-| selectedColor | The colour of the selected buttons in the pagination component. Requires RGB values, or RGBA. Comma delimited. |
-| selectedColorID | The colour of the selected buttons in the pagination component. Requires a MakeColor() value/id. |
+| selectedColor | The colour of the selected buttons in the pagination component. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | selectedTextBold | If the selected button text is bold. Accepts the values true, false, 0, and 1. |
-| selectedTextColor | The colour of the selected button text. Requires RGB values, or RGBA. Comma delimited. |
+| selectedTextColor | The colour of the selected button text. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | selectedTextSize | The size of the selected button text. Accepts decimals. |
 | showSkipToEndButtons | Whether or not skip to end buttons should be shown. Requires a minimum of 5 buttons in the pagination component. Accepts the values true, false, 0, and 1. |
 | size | The width and height of the template, comma delimited. Also accepts -1 in either one to create a square button. Accepts decimals. |
-| unselectedColor | The colour of the unselected buttons in the pagination component. Requires RGB values, or RGBA. Comma delimited. |
-| unselectedColorID | The colour of the unselected buttons in the pagination component. Requires a MakeColor() value/id. |
+| unselectedColor | The colour of the unselected buttons in the pagination component. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | unselectedTextBold | If the unselected button text is bold. Accepts the values true, false, 0, and 1. |
-| unselectedTextColor | The colour of the unselected button text. Requires RGB values, or RGBA. Comma delimited. |
-| unselectedTextSize | The size of the unselected button text. Accepts decimals. |
+| unselectedTextColor | The colour of the unselected button text. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | width | The width of the pagination component. Accepts decimals. |
 | x | The x position where the pagination component should be placed. |
 | y | The y position where the pagination component should be placed. |
