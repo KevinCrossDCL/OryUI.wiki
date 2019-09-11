@@ -65,8 +65,7 @@ Updates a specific item in a navigation drawer. See Available Parameters section
 ### Main
 | Parameter | Description |
 | :--- |:---|
-| color	| The colour of the navigation drawer. Requires RGB values, or RGBA. Comma delimited. |
-| colorID | The colour of the navigation drawer. Requires a MakeColor() value/id. |
+| color	| The colour of the navigation drawer. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | depth | The depth of the navigation drawer. |
 | drawerLocation | The location of the navigation drawer. Accepts the values left and right. |
 | position | The x and y position where the navigation drawer should be placed, comma delimited. |
@@ -79,30 +78,25 @@ Updates a specific item in a navigation drawer. See Available Parameters section
 ### Items
 | Parameter | Description |
 | :--- |:---|
-| color	| The colour of the item in the navigation drawer. Requires RGB values, or RGBA. Comma delimited. |
-| colorID | The colour of the item in the navigation drawer. Requires a MakeColor() value/id. |
+| color	| The colour of the item in the navigation drawer. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | height | The height of the item in the navigation drawer. Accepts decimals. |
 | icon | The icon to show on the item. See the list of [Available Icons](https://github.com/KevinCrossDCL/OryUI/wiki/Available-Icons) |
-| iconColor | The colour of the icon on the item. Requires RGB values, or RGBA. Comma delimited. |
-| iconColorID | The colour of the icon on the item. Requires a MakeColor() value/id. |
+| iconColor | The colour of the icon on the item. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | iconID | Apply a custom icon to the item. Requires a LoadImage() value/id. |
 | imageID | Apply an image to the background of the item in the navigation drawer. Requires a LoadImage() value/id. |
 | itemType | The type of item to add to the menu. Accepts the values: divider, header, option, and subtitle. |
 | name | The name/id to give to the item in the navigation drawer. |
 | text | The text shown on the item. |
 | textBold | If the item text is bold. Accepts the values true, false, 0, and 1. |
-| textColor | The colour of the item text. Requires RGB values, or RGBA. Comma delimited. |
-| textColorID | The colour of the item text. Requires a MakeColor() value/id. |
+| textColor | The colour of the item text. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | textSize | The size of the item text. Accepts decimals. |
 | rightText | The right text shown on the item. |
 | rightTextBold | If the right text is bold. Accepts the values true, false, 0, and 1. |
-| rightTextColor | The colour of the right text. Requires RGB values, or RGBA. Comma delimited. |
-| rightTextColorID | The colour of the right text. Requires a MakeColor() value/id. |
+| rightTextColor | The colour of the right text. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | rightTextSize | The size of the right text. Accepts decimals. |
 | subtitleText | The subtitle text shown on the item. |
 | subtitleTextBold | If the subtitle text is bold. Accepts the values true, false, 0, and 1. |
-| subtitleTextColor | The colour of the subtitle text. Requires RGB values, or RGBA. Comma delimited. |
-| subtitleTextColorID | The colour of the subtitle text. Requires a MakeColor() value/id. |
+| subtitleTextColor | The colour of the subtitle text. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | subtitleTextSize | The size of the subtitle text. Accepts decimals. |
 
 ## Example Code
