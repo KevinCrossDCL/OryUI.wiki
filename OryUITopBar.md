@@ -49,14 +49,12 @@ Updates a specific top bar action. See Available Parameters section below for th
 
 | Parameter | Description |
 | :--- |:---|
-| color | The colour of the top bar. Requires RGB values, or RGBA. Comma delimited. |
-| colorID | The colour of the top bar. Requires a MakeColor() value/id. |
+| color | The colour of the top bar. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | depth | The depth of the top bar. |
 | extended | Will show a larger (height) top bar. Good for showing images in the background. Accepts the values true, false, 0, and 1. |
 | icon | The icon to show on the right side of the top bar. See the list of [Available Icons](https://github.com/KevinCrossDCL/OryUI/wiki/Available-Icons) |
 | iconID | Apply a custom icon on the right side of the top bar. Requires a LoadImage() value/id. |
-| iconColor | The colour of the icons on the top bar (including navigation icon). Requires RGB values, or RGBA. Comma delimited. |
-| iconColorID | The colour of the icons on the top bar. Requires a MakeColor() value/id. |
+| iconColor | The colour of the icons on the top bar (including navigation icon). Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | imageID | Apply an image to the whole top bar background. Requires a LoadImage() value/id. |
 | navigationIcon | The icon to show on the left side of the top bar. See the list of [Available Icons](https://github.com/KevinCrossDCL/OryUI/wiki/Available-Icons) |
 | navigationIconID | Apply a custom icon on the left side of the top bar. Requires a LoadImage() value/id. |
@@ -64,7 +62,7 @@ Updates a specific top bar action. See Available Parameters section below for th
 | text | The text shown on the top bar. |
 | textAlignment	| The alignment of the text. Accepts left, center, and right. Also accepts the numeric values 0, 1, and 2. |
 | textBold | If the text is bold. Accepts the values true, false, 0, and 1. |
-| textColor | The colour of the button text. Requires RGB values, or RGBA. Comma delimited. |
+| textColor | The colour of the button text. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | x | The x position where the top bar should be placed. |
 | y | The y position where the top bar should be placed. |
 
