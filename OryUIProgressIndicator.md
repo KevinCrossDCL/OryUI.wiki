@@ -34,8 +34,7 @@ Updates a progress indicator. See Available Parameters section below for the opt
 
 | Parameter | Description |
 | :--- |:---|
-| color | The colour of the progress indicator. Requires RGB values, or RGBA. Comma delimited. |
-| colorID | The colour of the progress indicator. Requires a MakeColor() value/id. |
+| color | The colour of the progress indicator. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | depth | The depth of the progress indicator. |
 | fixToScreen | Fixes the progress indicator to screen. |
 | height | The height of the progress indicator. Accepts decimals. |
