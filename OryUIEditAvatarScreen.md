@@ -25,7 +25,7 @@ Updates an edit avatar screen. See Available Parameters section below for the op
 
 | Parameter | Description |
 | :--- |:---|
-| backgroundColor | The colour of the background. Requires RGB values, or RGBA. Comma delimited. Default is black. |
+| backgroundColor | The colour of the background. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. Default is black. |
 | cancelText | The text shown on the cancel button. Default is "Cancel". |
 | frameShape | The shape of the frame around the avatar. Default is circle. |
 | imageID | The original image before resized or cropped. Requires a LoadImage() value/id.
