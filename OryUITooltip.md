@@ -25,14 +25,12 @@ Updates a tooltip. See Available Parameters section below for the options.
 
 | Parameter | Description |
 | :--- |:---|
-| color	| The colour of the tooltip. Requires RGB values, or RGBA. Comma delimited. |
-| colorID | The colour of the tooltip. Requires a MakeColor() value/id. |
+| color	| The colour of the tooltip. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | depth | The depth of the tooltip. |
 | text | The text shown in the menu item. |
 | textAlignment | The alignment of the text. Accepts left, center, and right. Also accepts the numeric values 0, 1, and 2. |
 | textBold | If the text is bold. Accepts the values true, false, 0, and 1. |
-| textColor | The colour of the text. Requires RGB values, or RGBA. Comma delimited. |
-| textColorID | The colour of the text. Requires a MakeColor() value/id. |
+| textColor | The colour of the text. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | textSize | The size of the text. Accepts decimals. |
 
 ## Example Code
