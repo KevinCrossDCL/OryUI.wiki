@@ -10,29 +10,24 @@ Updates a specific list item in a list. See Available Parameters section below f
 
 | Parameter | Description |
 | :--- |:---|
-| color | The background colour of the list item. Requires RGB values, or RGBA. Comma delimited. |
-| colorID | The colour of the list item. Requires a MakeColor() value/id. |
+| color | The background colour of the list item. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | leftLine1Text | The text shown in line 1 on the left. |
-| leftLine1TextColor | The colour of the text in line 1 on the left. Requires RGB values, or RGBA. Comma delimited. |
-| leftLine1TextColorID | The colour of the text in line 1 on the left. Requires a MakeColor() value/id. |
+| leftLine1TextColor | The colour of the text in line 1 on the left. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | leftLine1TextSize | The size of the text in line 1 on the left. Accepts decimals. |
 | leftLine2Text | The text shown in line 2 on the left. |
-| leftLine2TextColor | The colour of the text in line 2 on the left. Requires RGB values, or RGBA. Comma delimited. |
-| leftLine2TextColorID | The colour of the text in line 2 on the left. Requires a MakeColor() value/id. |
+| leftLine2TextColor | The colour of the text in line 2 on the left. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | leftLine2TextSize | The size of the text in line 2 on the left. Accepts decimals. |
 | leftThumbnailImageID | Apply an image to the left of the list item. Requires a LoadImage() value/id. |
 | noOfLeftLines | The number of lines on the left side of this list item only. Accepts 0, 1, or 2. |
 | noOfRightLines | The number of lines on the right side of this list item only. Accepts 0, 1, or 2. |
 | rightIcon | The icon to show on the right side of this list item only. See the list of [Available Icons](https://github.com/KevinCrossDCL/OryUI/wiki/Available-Icons) |
-| rightIconColor | The colour of the icon on the right side of this list item only. Requires RGB values, or RGBA. Comma delimited. |
+| rightIconColor | The colour of the icon on the right side of this list item only. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | rightIconID | Apply a custom icon on the right side of this list item only. Requires a LoadImage() value/id. |
 | rightLine1Text | The text shown in line 1 on the right. |
-| rightLine1TextColor | The colour of the text in line 1 on the right. Requires RGB values, or RGBA. Comma delimited. |
-| rightLine1TextColorID | The colour of the text in line 1 on the right. Requires a MakeColor() value/id. |
+| rightLine1TextColor | The colour of the text in line 1 on the right. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | rightLine1TextSize | The size of the text in line 1 on the right. Accepts decimals. |
 | rightLine2Text | The text shown in line 2 on the right. |
-| rightLine2TextColor | The colour of the text in line 2 on the right. Requires RGB values, or RGBA. Comma delimited. |
-| rightLine2TextColorID | The colour of the text in line 2 on the right. Requires a MakeColor() value/id. |
+| rightLine2TextColor | The colour of the text in line 2 on the right. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | rightLine2TextSize | The size of the text in line 2 on the right. Accepts decimals. |
 
 ## Example Code
