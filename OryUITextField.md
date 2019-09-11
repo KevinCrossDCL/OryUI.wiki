@@ -29,11 +29,10 @@ Updates a textfield. See Available Parameters section below for the options.
 
 | Parameter | Description |
 | :--- |:---|
-| backgroundColor | The background colour of the textfield. Requires RGB values, or RGBA. Comma delimited. |
-| backgroundColorID | The background colour of the textfield. Requires a MakeColor() value/id. |
+| backgroundColor | The background colour of the textfield. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | depth | The depth of the textfield. |
 | helperText | The text shown in the helper text (displayed underneath the textfield). |
-| helperTextColor | The colour of the helper text. Requires RGB values, or RGBA. Comma delimited. |
+| helperTextColor | The colour of the helper text. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | inputText | The text shown in the textfield. |
 | inputType | The type of textfield. Accepts int, integer, str, and string. |
 | labelText | The label and placeholder text shown in the textfield. |
@@ -41,8 +40,7 @@ Updates a textfield. See Available Parameters section below for the options.
 | position | The x and y position where the textfield should be placed, comma delimited. |
 | showHelperText | Whether or not to show the helper text. Accepts values true, false, 1 and 0. |
 | size | The width and height of the textfield, comma delimited. Accepts decimals. ** Height is currently ignored ** |
-| strokeColor | The colour of the textfield active line and label. Requires RGB values, or RGBA. Comma delimited. |
-| strokeColorID | The colour of the textfield active line and label. Requires a MakeColor() value/id. |
+| strokeColor | The colour of the textfield active line and label. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | width | The width of the textfield. Accepts decimals. |
 | x | The x position where the textfield should be placed. |
 | y | The y position where the textfield should be placed. |
