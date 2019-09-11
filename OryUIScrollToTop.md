@@ -31,10 +31,10 @@ Updates a scroll to top button. See Available Parameters section below for the o
 
 | Parameter | Description |
 | :--- |:---|
-| color | The colour of the scroll to top button. Requires RGB values, or RGBA. Comma delimited. |
+| color | The colour of the scroll to top button. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | depth | The depth of the scroll to top button. |
 | icon | The icon to show on the scroll to top button. See the list of [Available Icons](https://github.com/KevinCrossDCL/OryUI/wiki/Available-Icons) |
-| iconColor | The colour of the icon. Requires RGB values, or RGBA. Comma delimited. |
+| iconColor | The colour of the icon. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | iconID | Apply a custom icon to the scroll to top button. Requires a LoadImage() value/id. |
 | placement | Where to place on the screen. Accepts the values bottomLeft, bottomCenter, and bottomRight. |
 | shadow | If a shadow should be shown below the scroll to top button. Accepts the values true, false, 0, and 1. |
