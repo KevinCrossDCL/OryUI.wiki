@@ -29,10 +29,10 @@ Updates a button. See Available Parameters section below for the options.
 | Parameter | Description |
 | :--- |:---|
 | attachToSpriteID | The ID of the sprite to attach the floating action button to. |
-| color | The colour of the button. Requires RGB values, or RGBA. Comma delimited. |
+| color | The colour of the button. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | depth | The depth of the button. |
 | icon | The icon to show on the button. See the list of [Available Icons](https://github.com/KevinCrossDCL/OryUI/wiki/Available-Icons) |
-| iconColor | The colour of the icon. Requires RGB values, or RGBA. Comma delimited. |
+| iconColor | The colour of the icon. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | iconID | Apply a custom icon to the button. Requires a LoadImage() value/id. |
 | mini | If a mini version of the floating action button should be used. Accepts the values true, false, 0, and 1. |
 | placement | Where to place on the screen or the sprite attached to. Accepts the values bottomLeft, bottomCenter, and bottomRight. More to come. |
