@@ -27,11 +27,11 @@ Returns the button name (buttonID) that was released.
 ### OryUIGetDialogButtonWidth(dialogID)
 Returns the width of a specific button in the dialog.
 
-### OryUIGetDialogHeight(dialogID)
-Returns the height of the dialog.
-
 ### OryUIGetDialogChecked(dialogID)
 Returns whether or not the checkbox on the dialog is checked.
+
+### OryUIGetDialogHeight(dialogID)
+Returns the height of the dialog.
 
 ### OryUIGetDialogVisible(dialogID)
 Returns whether or not the dialog is visible.
@@ -65,6 +65,7 @@ Updates a specific button in a dialog. See Available Parameters section below fo
 | Parameter | Description |
 | :--- |:---|
 | autoHeight | If true the dialog will resize to fit the contents. Accepts the values true, false, 0, and 1. |
+| checkboxAlignment | The alignment of the checkbox and text. Accepts left, center, and right. Also accepts the numeric values 0, 1, and 2. |
 | checkboxColor	| The colour of the checkbox on the dialog. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | checkboxText | The text shown besides the checkbox. |
 | checkboxTextBold | If the checkbox text is bold. Accepts the values true, false, 0, and 1. |
