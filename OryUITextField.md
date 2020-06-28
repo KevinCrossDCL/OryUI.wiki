@@ -16,8 +16,17 @@ Returns the whether or not the textfield has focus.
 ### OryUIGetTextfieldHeight(textfieldID)
 Returns the height of the textfield.
 
+### OryUIGetTextfieldString(textfieldID)
+Returns the textfield value.
+
 ### OryUIGetTextfieldWidth(textfieldID)
 Returns the width of the textfield.
+
+### OryUIGetTextfieldX(textfieldID)
+Returns X position of the textfield.
+
+### OryUIGetTextfieldY(textfieldID)
+Returns Y position of the textfield.
 
 ### OryUIInsertTextfieldListener(textfieldID)
 Inserts a textfield listener. Required in order to show the line at the bottom of the textfield when focused, and to move the textfield label.
@@ -41,6 +50,7 @@ Updates a textfield. See Available Parameters section below for the options.
 | showHelperText | Whether or not to show the helper text. Accepts values true, false, 1 and 0. |
 | size | The width and height of the textfield, comma delimited. Accepts decimals. ** Height is currently ignored ** |
 | strokeColor | The colour of the textfield active line and label. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
+| textColor | The colour of the textfield text. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | width | The width of the textfield. Accepts decimals. |
 | x | The x position where the textfield should be placed. |
 | y | The y position where the textfield should be placed. |
