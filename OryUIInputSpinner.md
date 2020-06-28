@@ -1,6 +1,9 @@
 ## Available Functions
 
 ### OryUIAnyInputSpinnerFocused()
+Returns whether or not any input spinner has focus.
+
+### OryUIAnyInputSpinnerTextfieldFocused()
 Returns whether or not any input spinner textfield has focus.
 
 ### OryUICreateInputSpinner(parameters$)
@@ -8,6 +11,15 @@ Creates an input spinner and returns a input spinner ID. See Available Parameter
 
 ### OryUIDeleteInputSpinner(inputSpinnerID)
 Deletes an input spinner.
+
+### OryUIGetInputSpinnerChangedValue(inputSpinnerID)
+Returns whether or not the input spinner value has changed.
+
+### OryUIGetInputSpinnerDefaultFloat(inputSpinnerID)
+Returns the input spinner default value as a float.
+
+### OryUIGetInputSpinnerDefaultInteger(inputSpinnerID)
+Returns the input spinner default value as a integer.
 
 ### OryUIGetInputSpinnerFloat(inputSpinnerID)
 Returns the input spinner textfield value as a float.
@@ -56,6 +68,7 @@ Updates an input spinner. See Available Parameters section below for the options
 | decimals | The number of decimals to show in the input spinner. |
 | defaultValue | The default value to show when the input spinner field is empty. |
 | depth | The depth of the inputSpinner. |
+| disableKeyboardInput | If disabled, only the buttons can be used to increase/decrease the value. Accepts the values true, false, 0, and 1. |
 | height | The height of the input spinner. Accepts decimals. |
 | inputText	| The text shown in the input spinner textfield. |
 | inactiveButtonColor | The colour of the buttons when inactive. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
