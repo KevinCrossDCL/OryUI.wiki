@@ -12,11 +12,11 @@ Disables a button.
 ### OryUIEnableButton(buttonID)
 Enables a button.
 
-### OryUIGetButtonHeld(buttonID)
-Returns whether or not the button is being held.
-
 ### OryUIGetButtonHeight(buttonID)
 Returns the height of the button.
+
+### OryUIGetButtonHeld(buttonID)
+Returns whether or not the button is being held.
 
 ### OryUIGetButtonPressed(buttonID)
 Returns whether or not the button is being pressed.
@@ -55,6 +55,7 @@ Updates a button. See Available Parameters section below for the options.
 | disabledTextBold | If the text is bold when disabled. Accepts the values true, false, 0, and 1. |
 | disabledTextColor | The colour of the button text when disabled. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | disabledTextSize | The size of the button text when disabled. Accepts decimals. |
+| enabled | If the button is enabled. Accepts the values true, false, 0, and 1.
 | enabledColor | The colour of the button when enabled. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | enabledIcon | The icon to show on the button when enabled. See the list of [Available Icons](https://github.com/KevinCrossDCL/OryUI/wiki/Available-Icons) |
 | enabledIconColor | The colour of the button icon when enabled. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
