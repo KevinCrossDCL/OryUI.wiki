@@ -6,6 +6,9 @@ Creates a menu and returns a menu ID. See Available Parameters section below for
 ### OryUIDeleteMenu(menuID)
 Deletes a menu.
 
+### OryUIDeleteMenuItem(menuID, itemID)
+Deletes an item from the menu.
+
 ### OryUIGetMenuHeight(menuID)
 Returns the height of the menu.
 
