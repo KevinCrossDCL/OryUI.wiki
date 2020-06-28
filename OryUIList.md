@@ -17,6 +17,12 @@ Returns the height of the list.
 ### OryUIGetListItemCount(listID)
 Returns the number of items in the list.
 
+### OryUIGetListX(listID)
+Returns the x position of the list.
+
+### OryUIGetListY(listID)
+Returns the y position of the list.
+
 ### OryUISetListItemCount(listID, count)
 Sets the number of items in the list. Will remove or add items to the required amount.
 
