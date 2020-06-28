@@ -17,6 +17,7 @@ Here you will find details for each of the UI components that's currently availa
 * [OryUINavigationDrawer](https://github.com/KevinCrossDCL/OryUI/wiki/OryUINavigationDrawer)
 * [OryUIPagination](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIPagination)
 * [OryUIProgressIndicator](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIProgressIndicator)
+* [OryUIScrollBar](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIScrollBar)
 * [OryUIScrollToTop](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIScrollToTop)
 * [OryUISprite](https://github.com/KevinCrossDCL/OryUI/wiki/OryUISprite)
 * [OryUITabs](https://github.com/KevinCrossDCL/OryUI/wiki/OryUITabs)
