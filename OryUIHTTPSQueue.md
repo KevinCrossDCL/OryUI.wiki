@@ -12,6 +12,12 @@ Creates a https queue.
 ### OryUIDeleteHTTPSQueue(httpsQueueID)
 Deletes a https queue.
 
+### OryUIFindNameInHTTPSQueue(httpsQueueID, name$)
+Searches for and returns the index/slot number where a match was found.
+
+### OryUIFindScriptInHTTPSQueue(httpsQueueID, script$)
+Searches for and returns the index/slot number where a match was found.
+
 ### OryUIGetHTTPSQueueFailedCount(httpsQueueID)
 Returns the number of times the https queue has failed to gain a success response code.
 
@@ -33,6 +39,12 @@ Returns the last successful https queue script name.
 ### OryUIInsertHTTPSQueueListener(httpsQueueID)
 Required to control the https queue.
 
+### OryUIIsNameInHTTPSQueue(httpsQueueID, name$)
+Searches for and returns true (1) where a match was found.
+
+### OryUIIsScriptInHTTPSQueue(httpsQueueID, name$)
+Searches for and returns true (1) where a match was found.
+
 ### OryUIPrintHTTPSQueue(httpsQueueID)
 Prints a log on screen of the https queue and the items within it.
 
@@ -43,6 +55,7 @@ Updates a https queue. See Available Parameters section below for the options.
 
 | Parameter | Description |
 | :--- |:---|
+| delay | The delay/pause that should be applied between each request. |
 | domain | The domain name the https requests are being sent to. Required. |
 | ssl | Whether or not the https request are being sent via ssl or not. |
 | timeout | The maximum time in milliseconds before a request times out. |
