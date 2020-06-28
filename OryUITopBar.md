@@ -15,11 +15,23 @@ Returns the height of a specific action button (by index) at the right of the to
 ### OryUIGetTopBarActionReleasedID(topBarID)
 Returns the index/id of the action button at the right of the top bar that was just released.
 
+### OryUIGetTopBarActionReleasedName(topBarID)
+Returns the name of the action button at the right of the top bar that was just released.
+
+### OryUIGetTopBarActionWidthByIcon(topBarID, actionIcon$)
+Returns the width of a specific action button (by icon name) at the right of the top bar.
+
 ### OryUIGetTopBarActionWidthByID(topBarID, actionID)
 Returns the width of a specific action button (by index) at the right of the top bar.
 
+### OryUIGetTopBarActionXByIcon(topBarID, actionIcon$)
+Returns the x position of a specific action button (by icon name) at the right of the top bar.
+
 ### OryUIGetTopBarActionXByID(topBarID, actionID)
 Returns the x position of a specific action button (by index) at the right of the top bar.
+
+### OryUIGetTopBarActionYByIcon (topBarID, actionIcon$)
+Returns the x position of a specific action button (by icon name) at the right of the top bar.
 
 ### OryUIGetTopBarActionYByID(topBarID, actionID)
 Returns the x position of a specific action button (by index) at the right of the top bar.
@@ -29,6 +41,12 @@ Returns the height of the top bar.
 
 ### OryUIGetTopBarNavigationReleased(topBarID)
 Returns whether or not the navigation button/icon was released.
+
+### OryUIGetTopBarNavigationReleasedIcon(topBarID)
+Returns the icon name for the navigation button that was released.
+
+### OryUIGetTopBarNavigationReleasedName(topBarID)
+Returns the name of the navigation button that was released.
 
 ### OryUIInsertTopBarAction(topBarID, index, parameters$)
 Inserts a new action at the right of the top bar. At the moment -1 is the only accepted index, which will put a new action at the end of the list.
@@ -56,6 +74,7 @@ Updates a specific top bar action. See Available Parameters section below for th
 | iconID | Apply a custom icon on the right side of the top bar. Requires a LoadImage() value/id. |
 | iconColor | The colour of the icons on the top bar (including navigation icon). Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | imageID | Apply an image to the whole top bar background. Requires a LoadImage() value/id. |
+| name | Sets the name of the top bar action. |
 | navigationIcon | The icon to show on the left side of the top bar. See the list of [Available Icons](https://github.com/KevinCrossDCL/OryUI/wiki/Available-Icons) |
 | navigationIconID | Apply a custom icon on the left side of the top bar. Requires a LoadImage() value/id. |
 | position | The x and y position where the top bar should be placed, comma delimited. |
