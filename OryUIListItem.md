@@ -1,10 +1,22 @@
 ## Available Functions
 
+### OryUIGetListItemRightButtonReleased(listID)
+Returns the index of the list item where the right button was released.
+
+### OryUIGetListItemRightIconReleased(listID)
+Returns the index of the list item where the right icon was released.
+
+### OryUIGetListItemRightIconReleasedType(listID)
+Returns the type of right icon released.
+
 ### OryUIInsertListItem(listID, index, parameters$)
 Inserts a new item into the list at the chosen location. At the moment -1 is the only accepted index, which will put a new item at the end of the list.
 
 ### OryUIUpdateListItem(listID, listItemID, parameters$)
 Updates a specific list item in a list. See Available Parameters section below for the options.
+
+### OryUIUpdateListItemRightButton(listID, listItemID, parameters$)
+Updates the button on a specific list item in a list. See [OryUIButton Available Parameters](https://github.com/KevinCrossDCL/OryUI/wiki/OryUIButton#available-parameters-all-optional) for the options.
 
 ## Available Parameters (all optional)
 
