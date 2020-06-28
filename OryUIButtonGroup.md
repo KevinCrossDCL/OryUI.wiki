@@ -45,6 +45,12 @@ Returns the width of the button in the button group.
 ### OryUIGetButtonGroupWidth(buttonGroupID)
 Returns the width of the button group.
 
+### OryUIGetButtonGroupX(buttonGroupID)
+Returns the x position of the button group.
+
+### OryUIGetButtonGroupY(buttonGroupID)
+Returns the y position of the button group.
+
 ### OryUIInsertButtonGroupItem(buttonGroupID, index, parameters$)
 Inserts a button into the button group at the chosen location. At the moment -1 is the only accepted index, which will put a new button at the end of the list.
 
@@ -79,6 +85,7 @@ Updates a specific button in a button group. See Available Parameters section be
 | name | The name/id to give to the button. |
 | offset | The x and y position where the offset should be placed, comma delimited. Also accepts a single value 'center'. Accepts decimals. |
 | position | The x and y position where the button group should be placed, comma delimited. |
+| selected | If the button is selected. Accepts the values true, false, 0, and 1. |
 | selectedColor | The colour of the button if selected. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | selectedIconColor | The colour of the button icon if selected. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | selectedTextBold | If the text is bold when button selected. Accepts the values true, false, 0, and 1. |
