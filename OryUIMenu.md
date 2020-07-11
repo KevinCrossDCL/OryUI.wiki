@@ -76,6 +76,7 @@ Updates a specific item in a menu. See Available Parameters section below for th
 | textBold | If the text is bold. Accepts the values true, false, 0, and 1. |
 | textColor | The colour of the text. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | textSize | The size of the text. Accepts decimals. |
+| width | The width of the menu. Accepts decimals. |
 
 ## Example Code
 
