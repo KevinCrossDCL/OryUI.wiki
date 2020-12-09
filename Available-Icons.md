@@ -1,18 +1,5 @@
 ## Available Icons
 
-Here is a list of icons that can be used in some of the OryUI components. If the component accepts the parameter "icon" then you can use any of the below icons. More will be added over time.
+OryUI now uses the Material Icons. At present it only uses their baseline icons. If you want to use a specific icon you just need to reference the name that they have used which you can find here: https://material.io/resources/icons/?style=baseline
 
-| Icon | Image |
-| :--- |:---|
-| Add | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Add.png) |
-| Back | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Back.png) |
-| Camera | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Camera.png) |
-| Cancel | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Cancel.png) |
-| Delete | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Delete.png) |
-| Menu | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Menu.png) |
-| Profile | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Profile.png) |
-| Refresh | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Refresh.png) |
-| Save | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Save.png) |
-| ScrollToTop | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Scroll-To-Top.png) |
-| Share | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Share.png) |
-| Subtract | ![](https://github.com/KevinCrossDCL/OryUI/blob/master/GitHub%20Wiki%20Images/Icon-Subtract.png) |
+For example if the icon name is bookmark_border then that's the name you would use in the OryUI widget that you're adding the icon to. It's important the names match exactly, so include the underscores where necessary.
